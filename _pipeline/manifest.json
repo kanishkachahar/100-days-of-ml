@@ -1,0 +1,4543 @@
+{
+  "course": "CampusX 100 Days of Machine Learning",
+  "lectures": [
+    {
+      "num": 1,
+      "videoId": "ZftI2fEz0Fw",
+      "title": "What is Machine Learning? | 100 Days of Machine Learning"
+    },
+    {
+      "num": 2,
+      "videoId": "1v3_AQ26jZ0",
+      "title": "AI Vs ML Vs DL for Beginners in Hindi"
+    },
+    {
+      "num": 3,
+      "videoId": "81ymPYEtFOw",
+      "title": "Types of Machine Learning for Beginners | Types of Machine learning in Hindi | Types of ML in Depth"
+    },
+    {
+      "num": 4,
+      "videoId": "nPrhFxEuTYU",
+      "title": "Batch Machine Learning | Offline Vs Online Learning | Machine Learning Types"
+    },
+    {
+      "num": 5,
+      "videoId": "3oOipgCbLIk",
+      "title": "Online Machine Learning | Online Learning | Online Vs Offline Machine Learning"
+    },
+    {
+      "num": 6,
+      "videoId": "ntAOq1ioTKo",
+      "title": "Instance-Based Vs Model-Based Learning | Types of Machine Learning"
+    },
+    {
+      "num": 7,
+      "videoId": "WGUNAJki2S4",
+      "title": "Challenges in Machine Learning | Problems in Machine Learning"
+    },
+    {
+      "num": 8,
+      "videoId": "UZio8TcTMrI",
+      "title": "Application of Machine Learning | Real Life Machine Learning Applications"
+    },
+    {
+      "num": 9,
+      "videoId": "iDbhQGz_rEo",
+      "title": "Machine Learning Development Life Cycle | MLDLC in Data Science"
+    },
+    {
+      "num": 10,
+      "videoId": "93rKZs0MkgU",
+      "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer | Data Science Job Roles"
+    },
+    {
+      "num": 11,
+      "videoId": "vVhD2EyS41Y",
+      "title": "What are Tensors | Tensor In-depth Explanation | Tensor in Machine Learning"
+    },
+    {
+      "num": 12,
+      "videoId": "82P5N2m41jE",
+      "title": "Installing Anaconda For Data Science | Jupyter Notebook for Machine Learning | Google Colab for ML"
+    },
+    {
+      "num": 13,
+      "videoId": "dr7z7a_8lQw",
+      "title": "End to End Toy Project | Day 13 | 100 Days of Machine Learning"
+    },
+    {
+      "num": 14,
+      "videoId": "A9SezQlvakw",
+      "title": "How to Frame a Machine Learning Problem | How to plan a Data Science Project Effectively"
+    },
+    {
+      "num": 15,
+      "videoId": "a_XrmKlaGTs",
+      "title": "Working with CSV files | Day 15 | 100 Days of Machine Learning"
+    },
+    {
+      "num": 16,
+      "videoId": "fFwRC-fapIU",
+      "title": "Working with JSON/SQL | Day 16 | 100 Days of Machine Learning"
+    },
+    {
+      "num": 17,
+      "videoId": "roTZJaxjnJc",
+      "title": "Fetching Data From an API | Day 17 | 100 Days of Machine Learning"
+    },
+    {
+      "num": 18,
+      "videoId": "8NOdgjC1988",
+      "title": "Fetching data using Web Scraping | Day 18 | 100 Days of Machine Learning"
+    },
+    {
+      "num": 19,
+      "videoId": "mJlRTUuVr04",
+      "title": "Understanding Your Data | Day 19 | 100 Days of Machine Learning"
+    },
+    {
+      "num": 20,
+      "videoId": "4HyTlbHUKSw",
+      "title": "EDA using Univariate Analysis | Day 20 | 100 Days of Machine Learning"
+    },
+    {
+      "num": 21,
+      "videoId": "6D3VtEfCw7w",
+      "title": "EDA using Bivariate and Multivariate Analysis | Day 21 | 100 Days of Machine Learning"
+    },
+    {
+      "num": 22,
+      "videoId": "E69Lg2ZgOxg",
+      "title": "Pandas Profiling | Day 22 | 100 Days of Machine Learning"
+    },
+    {
+      "num": 23,
+      "videoId": "sluoVhT0ehg",
+      "title": "What is Feature Engineering | Day 23 | 100 Days of Machine Learning"
+    },
+    {
+      "num": 24,
+      "videoId": "1Yw9sC0PNwY",
+      "title": "Feature Scaling - Standardization | Day 24 | 100 Days of Machine Learning"
+    },
+    {
+      "num": 25,
+      "videoId": "eBrGyuA2MIg",
+      "title": "Feature Scaling - Normalization | MinMaxScaling | MaxAbsScaling | RobustScaling"
+    },
+    {
+      "num": 26,
+      "videoId": "w2GglmYHfmM",
+      "title": "Encoding Categorical Data | Ordinal Encoding | Label Encoding"
+    },
+    {
+      "num": 27,
+      "videoId": "U5oCv3JKWKA",
+      "title": "One Hot Encoding | Handling Categorical Data | Day 27 | 100 Days of Machine Learning"
+    },
+    {
+      "num": 28,
+      "videoId": "5TVj6iEBR4I",
+      "title": "Column Transformer in Machine Learning | How to use ColumnTransformer in Sklearn"
+    },
+    {
+      "num": 29,
+      "videoId": "xOccYkgRV4Q",
+      "title": "Machine Learning Pipelines A-Z | Day 29 | 100 Days of Machine Learning"
+    },
+    {
+      "num": 30,
+      "videoId": "cTjj3LE8E90",
+      "title": "Function Transformer | Log Transform | Reciprocal Transform | Square Root Transform"
+    },
+    {
+      "num": 31,
+      "videoId": "lV_Z4HbNAx0",
+      "title": "Power Transformer | Box - Cox Transform | Yeo - Johnson Transform"
+    },
+    {
+      "num": 32,
+      "videoId": "kKWsJGKcMvo",
+      "title": "Binning and Binarization | Discretization | Quantile Binning | KMeans Binning"
+    },
+    {
+      "num": 33,
+      "videoId": "9xiX-I5_LQY",
+      "title": "Handling Mixed Variables | Feature Engineering"
+    },
+    {
+      "num": 34,
+      "videoId": "J73mvgG9fFs",
+      "title": "Handling Date and Time Variables | Day 34 | 100 Days of Machine Learning"
+    },
+    {
+      "num": 35,
+      "videoId": "aUnNWZorGmk",
+      "title": "Handling Missing Data | Part 1 | Complete Case Analysis"
+    },
+    {
+      "num": 36,
+      "videoId": "mCL2xLBDw8M",
+      "title": "Handling missing data | Numerical Data | Simple Imputer"
+    },
+    {
+      "num": 37,
+      "videoId": "l_Wip8bEDFQ",
+      "title": "Handling Missing Categorical Data | Simple Imputer | Most Frequent Imputation | Missing Category Imp"
+    },
+    {
+      "num": 38,
+      "videoId": "Ratcir3p03w",
+      "title": "Missing Indicator | Random Sample Imputation | Handling Missing Data Part 4"
+    },
+    {
+      "num": 39,
+      "videoId": "-fK-xEev2I8",
+      "title": "KNN Imputer | Multivariate Imputation | Handling Missing Data Part 5"
+    },
+    {
+      "num": 40,
+      "videoId": "a38ehxv3kyk",
+      "title": "Multivariate Imputation by Chained Equations for Missing Value | MICE Algorithm | Iterative Imputer"
+    },
+    {
+      "num": 41,
+      "videoId": "Lln1PKgGr_M",
+      "title": "What are Outliers | Outliers in Machine Learning"
+    },
+    {
+      "num": 42,
+      "videoId": "OnPE-Z8jtqM",
+      "title": "Outlier Detection and Removal using Z-score Method | Handling Outliers Part 2"
+    },
+    {
+      "num": 43,
+      "videoId": "Ccv1-W5ilak",
+      "title": "Outlier Detection and Removal using the IQR Method | Handing Outliers Part 3"
+    },
+    {
+      "num": 44,
+      "videoId": "bcXA4CqRXvM",
+      "title": "Outlier Detection using the Percentile Method | Winsorization Technique"
+    },
+    {
+      "num": 45,
+      "videoId": "ma-h30PoFms",
+      "title": "Feature Construction | Feature Splitting"
+    },
+    {
+      "num": 46,
+      "videoId": "ToGuhynu-No",
+      "title": "Curse of Dimensionality"
+    },
+    {
+      "num": 47,
+      "videoId": "iRbsBi5W0-c",
+      "title": "Principle Component Analysis  (PCA) | Part 1 | Geometric Intuition"
+    },
+    {
+      "num": 48,
+      "videoId": "tXXnxjj2wM4",
+      "title": "Principle Component Analysis (PCA) | Part 2 | Problem Formulation and Step by Step Solution"
+    },
+    {
+      "num": 49,
+      "videoId": "tofVCUDrg4M",
+      "title": "Principle Component Analysis(PCA) | Part 3 | Code Example and Visualization"
+    },
+    {
+      "num": 50,
+      "videoId": "UZPfbG0jNec",
+      "title": "Simple Linear Regression | Code + Intuition | Simplest Explanation in Hindi"
+    },
+    {
+      "num": 51,
+      "videoId": "dXHIDLPKdmA",
+      "title": "Simple Linear Regression | Mathematical Formulation | Coding from Scratch"
+    },
+    {
+      "num": 52,
+      "videoId": "Ti7c-Hz7GSM",
+      "title": "Regression Metrics | MSE, MAE & RMSE | R2 Score & Adjusted R2 Score"
+    },
+    {
+      "num": 53,
+      "videoId": "ashGekqstl8",
+      "title": "Multiple Linear Regression | Geometric Intuition & Code"
+    },
+    {
+      "num": 54,
+      "videoId": "NU37mF5q8VE",
+      "title": "Multiple Linear Regression | Part 2 | Mathematical Formulation From Scratch"
+    },
+    {
+      "num": 55,
+      "videoId": "VmZWXzxmNrE",
+      "title": "Multiple Linear Regression | Part 3 | Code From Scratch"
+    },
+    {
+      "num": 56,
+      "videoId": "EmSNAtcHLm8",
+      "title": "What are the main Assumptions of Linear Regression? | Top 5 Assumptions of Linear Regression"
+    },
+    {
+      "num": 57,
+      "videoId": "ORyfPJypKuU",
+      "title": "Gradient Descent From Scratch | End to End Gradient Descent | Gradient Descent Animation"
+    },
+    {
+      "num": 58,
+      "videoId": "Jyo53pAyVAM",
+      "title": "Batch Gradient Descent with Code Demo | Simple Explanation in Hindi"
+    },
+    {
+      "num": 59,
+      "videoId": "V7KBAa_gh4c",
+      "title": "Stochastic Gradient Descent"
+    },
+    {
+      "num": 60,
+      "videoId": "_scscQ4HVTY",
+      "title": "Mini-Batch Gradient Descent"
+    },
+    {
+      "num": 61,
+      "videoId": "BNWLf3cKdbQ",
+      "title": "Polynomial Regression | Machine Learning"
+    },
+    {
+      "num": 62,
+      "videoId": "74DU02Fyrhk",
+      "title": "Bias Variance Trade-off | Overfitting and Underfitting in Machine Learning"
+    },
+    {
+      "num": 63,
+      "videoId": "aEow1QoTLo0",
+      "title": "Ridge Regression Part 1 | Geometric Intuition and Code | Regularized Linear Models"
+    },
+    {
+      "num": 64,
+      "videoId": "oDlZBQjk_3A",
+      "title": "Ridge Regression Part 2 | Mathematical Formulation & Code from scratch | Regularized Linear Models"
+    },
+    {
+      "num": 65,
+      "videoId": "Fci_wwMp8G8",
+      "title": "Ridge Regression Part 3 | Gradient Descent | Regularized Linear Models"
+    },
+    {
+      "num": 66,
+      "videoId": "8osKeShYVRQ",
+      "title": "5 Key Points - Ridge Regression | Part 4 | Regularized Linear Models"
+    },
+    {
+      "num": 67,
+      "videoId": "HLF4bFbBgwk",
+      "title": "Lasso Regression | Intuition and Code Sample | Regularized Linear Models"
+    },
+    {
+      "num": 68,
+      "videoId": "FN4aZPIAfI4",
+      "title": "Why Lasso Regression creates sparsity?"
+    },
+    {
+      "num": 69,
+      "videoId": "2g2DBkFhTTY",
+      "title": "ElasticNet Regression | Intuition and Code Example | Regularized Linear Models"
+    },
+    {
+      "num": 70,
+      "videoId": "XNXzVfItWGY",
+      "title": "Logistic Regression Part 1 | Perceptron Trick"
+    },
+    {
+      "num": 71,
+      "videoId": "tLezwPKvPK4",
+      "title": "Logistic Regression Part 2 | Perceptron Trick Code"
+    },
+    {
+      "num": 72,
+      "videoId": "ehO0-6i9qD4",
+      "title": "Logistic Regression Part 3 | Sigmoid Function | 100 Days of ML"
+    },
+    {
+      "num": 73,
+      "videoId": "6bXOo0sxY5c",
+      "title": "Logistic Regression Part 4 | Loss Function | Maximum Likelihood | Binary Cross Entropy"
+    },
+    {
+      "num": 74,
+      "videoId": "awjXaFR1jOM",
+      "title": "Derivative of Sigmoid Function"
+    },
+    {
+      "num": 75,
+      "videoId": "ABrrSwMYWSg",
+      "title": "Logistic Regression Part 5 | Gradient Descent & Code From Scratch"
+    },
+    {
+      "num": 76,
+      "videoId": "c09drtuCS3c",
+      "title": "Accuracy and Confusion Matrix | Type 1 and Type 2 Errors | Classification Metrics Part 1"
+    },
+    {
+      "num": 77,
+      "videoId": "iK-kdhJ-7yI",
+      "title": "Precision, Recall and F1 Score | Classification Metrics Part 2"
+    },
+    {
+      "num": 78,
+      "videoId": "gdW6hj9IXaA",
+      "title": "ROC Curve in Machine Learning | ROC-AUC in Machine Learning Simplified | CampusX"
+    },
+    {
+      "num": 79,
+      "videoId": "Z8noL_0M4tw",
+      "title": "Softmax Regression || Multinomial Logistic Regression || Logistic Regression Part 6"
+    },
+    {
+      "num": 80,
+      "videoId": "WnBYW_DX3sM",
+      "title": "Polynomial Features in Logistic Regression | Non Linear Logistic Regression | Logistic Regression 7"
+    },
+    {
+      "num": 81,
+      "videoId": "ay_OcblJasE",
+      "title": "Logistic Regression Hyperparameters || Logistic Regression Part 8"
+    },
+    {
+      "num": 82,
+      "videoId": "Ty7knppVo9E",
+      "title": "Naive Bayes Classifier | Part 1 | Conditional Probability"
+    },
+    {
+      "num": 83,
+      "videoId": "0GD480CnrO4",
+      "title": "Naive Bayes Classifier | Part 2 | Independent Events in Probability"
+    },
+    {
+      "num": 84,
+      "videoId": "nneTjTYikBE",
+      "title": "Naive Bayes Classifier | Part 3 | Mutually Exclusive Events"
+    },
+    {
+      "num": 85,
+      "videoId": "Oqw-v-Z7PuU",
+      "title": "Naive Bayes Classifier | Part 4 | Bayes Theorem in Probability"
+    },
+    {
+      "num": 86,
+      "videoId": "aAEHjXDHtbE",
+      "title": "Naive Bayes Classifier | Part 5 | Problem based upon Bayes Theorem"
+    },
+    {
+      "num": 87,
+      "videoId": "ZR1_QtLk_4U",
+      "title": "Naive Bayes Classifier | Part 6 | Intuition"
+    },
+    {
+      "num": 88,
+      "videoId": "2PVRG45eVrY",
+      "title": "Naive Bayes Classifier | Part 7 | Mathematics behind Naive Bayes Algorithm"
+    },
+    {
+      "num": 89,
+      "videoId": "DeeWsqoY4Eo",
+      "title": "Naive Bayes Classifier | Part 8 | Simple Example Code"
+    },
+    {
+      "num": 90,
+      "videoId": "TCgK2nBJx9o",
+      "title": "Naive Bayes Part 9 | Handling Numerical Data"
+    },
+    {
+      "num": 91,
+      "videoId": "abnL_GUGub4",
+      "title": "What is K Nearest Neighbors? | KNN Explained in Hindi | Simple Overview in 1 Video | CampusX"
+    },
+    {
+      "num": 92,
+      "videoId": "ugTxMLjLS8M",
+      "title": "Support Vector Machines | Geometric Intuition"
+    },
+    {
+      "num": 93,
+      "videoId": "yCAlHPDgWtM",
+      "title": "Mathematics of SVM | Support Vector Machines | Hard margin SVM"
+    },
+    {
+      "num": 94,
+      "videoId": "utqrvIFAE1k",
+      "title": "Mathematics of Support Vector Machine | Soft Margin SVM"
+    },
+    {
+      "num": 95,
+      "videoId": "egxjT0p7_K8",
+      "title": "Kernel Trick in SVM | Geometric Intuition"
+    },
+    {
+      "num": 96,
+      "videoId": "pjvmVMDrzVU",
+      "title": "Kernel Trick in SVM | Code Example"
+    },
+    {
+      "num": 97,
+      "videoId": "IZnno-dKgVQ",
+      "title": "Decision Trees Geometric Intuition | Entropy | Gini impurity | Information Gain"
+    },
+    {
+      "num": 98,
+      "videoId": "mDEV0Iucwz0",
+      "title": "Decision Trees - Hyperparameters | Overfitting and Underfitting in Decision Trees"
+    },
+    {
+      "num": 99,
+      "videoId": "RANHxyAvtM4",
+      "title": "Regression Trees | Decision Trees Part 3"
+    },
+    {
+      "num": 100,
+      "videoId": "SlMZqfvl5uw",
+      "title": "Awesome Decision Tree Visualization using dtreeviz library"
+    },
+    {
+      "num": 101,
+      "videoId": "bHK1fE_BUms",
+      "title": "Introduction to Ensemble Learning | Ensemble Techniques in Machine Learning"
+    },
+    {
+      "num": 102,
+      "videoId": "_W1i-c_6rOk",
+      "title": "Voting Ensemble |  Introduction and Core Idea | Part 1"
+    },
+    {
+      "num": 103,
+      "videoId": "pGQnNYdPTvY",
+      "title": "Voting Ensemble | Classification | Voting Classifier | Hard Voting Vs Soft Voting | Part 2"
+    },
+    {
+      "num": 104,
+      "videoId": "ut4vh59rGkw",
+      "title": "Voting Ensemble | Regression | Part 3"
+    },
+    {
+      "num": 105,
+      "videoId": "LUiBOAy7x6Y",
+      "title": "Bagging | Introduction | Part 1"
+    },
+    {
+      "num": 106,
+      "videoId": "-1T54G_E-ys",
+      "title": "Bagging Ensemble | Part 2 | Bagging Classifiers"
+    },
+    {
+      "num": 107,
+      "videoId": "HYVzrETXbkE",
+      "title": "Bagging Ensemble | Part 3 | Bagging Regressor"
+    },
+    {
+      "num": 108,
+      "videoId": "F9uESCHGjhA",
+      "title": "Introduction to Random Forest | Intuition behind the Algorithm"
+    },
+    {
+      "num": 109,
+      "videoId": "jHgG4gjuFAk",
+      "title": "How Random Forest Performs So Well? Bias Variance Trade-Off in Random Forest"
+    },
+    {
+      "num": 110,
+      "videoId": "l93jRojZMqU",
+      "title": "Bagging Vs Random Forest | What is the difference between Bagging and Random Forest | Very Important"
+    },
+    {
+      "num": 111,
+      "videoId": "WOFVY_wQ9wU",
+      "title": "Random Forest Hyper-parameters"
+    },
+    {
+      "num": 112,
+      "videoId": "4Im0CT43QxY",
+      "title": "Hyperparameter Tuning Random Forest using GridSearchCV and RandomizedSearchCV | Code Example"
+    },
+    {
+      "num": 113,
+      "videoId": "tdDhyFoSG94",
+      "title": "OOB Score | Out of Bag Evaluation in Random Forest | Machine Learning"
+    },
+    {
+      "num": 114,
+      "videoId": "R47JAob1xBY",
+      "title": "Feature Importance using Random Forest and Decision Trees | How is Feature Importance calculated"
+    },
+    {
+      "num": 115,
+      "videoId": "sFKnP0iP0K0",
+      "title": "How Adaboost Classifier Works? | Geometric Intuition"
+    },
+    {
+      "num": 116,
+      "videoId": "RT0t9a3Xnfw",
+      "title": "AdaBoost - A Step by Step Explanation"
+    },
+    {
+      "num": 117,
+      "videoId": "a20TaKNsriE",
+      "title": "AdaBoost Algorithm | Code from Scratch"
+    },
+    {
+      "num": 118,
+      "videoId": "JmXnztjULnQ",
+      "title": "AdaBoost Hyperparameters | GridSearchCV in Adaboost"
+    },
+    {
+      "num": 119,
+      "videoId": "7M5oWXCpDEw",
+      "title": "Bagging Vs Boosting | What is the difference between Bagging and Boosting"
+    },
+    {
+      "num": 120,
+      "videoId": "fbKz7N92mhQ",
+      "title": "Gradient Boosting Explained | How Gradient Boosting Works?"
+    },
+    {
+      "num": 121,
+      "videoId": "nMNiTZm-qY0",
+      "title": "Gradient Boosting Regression Part 2 | Mathematics of Gradient Boosting"
+    },
+    {
+      "num": 122,
+      "videoId": "4p5EQtyxSyI",
+      "title": "Gradient Boosting for Classification | Geometric Intuition | CampusX"
+    },
+    {
+      "num": 123,
+      "videoId": "C6aDw4y8qJ0",
+      "title": "Introduction to XGBOOST | Machine Learning | CampusX"
+    },
+    {
+      "num": 124,
+      "videoId": "gmp2tS2joaA",
+      "title": "XGBoost for Regression | XGBoost Part 2 | CampusX"
+    },
+    {
+      "num": 125,
+      "videoId": "mELtxVUNNrw",
+      "title": "XGBoost For Classification | How XGBoost works on Classification Problems | CampusX"
+    },
+    {
+      "num": 126,
+      "videoId": "0Eo-_5bfers",
+      "title": "The Maths Behind XGBoost | Machine Learning | CampusX"
+    },
+    {
+      "num": 127,
+      "videoId": "O-aDHBGMqXA",
+      "title": "Stacking and Blending Ensembles"
+    },
+    {
+      "num": 128,
+      "videoId": "5shTLzwAdEc",
+      "title": "K-Means Clustering Algorithm | Geometric Intuition | Clustering | Unsupervised Learning"
+    },
+    {
+      "num": 129,
+      "videoId": "UPvv9SprgVo",
+      "title": "K-Means Clustering Algorithm in Python | Practical Example | Student Clustering Example | sklearn"
+    },
+    {
+      "num": 130,
+      "videoId": "MFraC1JObUo",
+      "title": "K-Means Clustering Algorithm From Scratch In Python | ML Algorithms From Scratch"
+    },
+    {
+      "num": 131,
+      "videoId": "Ka5i9TVUT-E",
+      "title": "Agglomerative Hierarchical Clustering | Python Code Example"
+    },
+    {
+      "num": 132,
+      "videoId": "1_bLnsNmhCI",
+      "title": "DBSCAN Clustering Algorithms | Density Based Clustering | How DBSCAN Works | CampusX"
+    },
+    {
+      "num": 133,
+      "videoId": "yh2AKoJCV3k",
+      "title": "Imbalanced Data in Machine Learning | Undersampling | Oversampling | SMOTE"
+    },
+    {
+      "num": 134,
+      "videoId": "E2b3SKMw934",
+      "title": "Hyperparameter Tuning using Optuna | Bayesian Optimization using Optuna"
+    }
+  ],
+  "concepts": [
+    {
+      "key": "what-is-machine-learning",
+      "lectureNum": 1,
+      "name": "What is Machine Learning?",
+      "focus": "What is Machine Learning?",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "What is Machine Learning? | 100 Days of Machine Learning",
+      "ssCount": 0
+    },
+    {
+      "key": "ai-vs-ml-vs-dl-for-beginners-in-hindi",
+      "lectureNum": 2,
+      "name": "AI Vs ML Vs DL for Beginners in Hindi",
+      "focus": "AI Vs ML Vs DL for Beginners in Hindi",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "AI Vs ML Vs DL for Beginners in Hindi",
+      "ssCount": 0
+    },
+    {
+      "key": "types-of-machine-learning-for-beginners",
+      "lectureNum": 3,
+      "name": "Types of Machine Learning for Beginners",
+      "focus": "Types of Machine Learning for Beginners",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "Types of Machine Learning for Beginners | Types of Machine learning in Hindi | Types of ML in Depth",
+      "ssCount": 0
+    },
+    {
+      "key": "batch-machine-learning",
+      "lectureNum": 4,
+      "name": "Batch Machine Learning",
+      "focus": "Batch Machine Learning",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "Batch Machine Learning | Offline Vs Online Learning | Machine Learning Types",
+      "ssCount": 0
+    },
+    {
+      "key": "online-machine-learning",
+      "lectureNum": 5,
+      "name": "Online Machine Learning",
+      "focus": "Online Machine Learning",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "Online Machine Learning | Online Learning | Online Vs Offline Machine Learning",
+      "ssCount": 0
+    },
+    {
+      "key": "instance-based-vs-model-based-learning",
+      "lectureNum": 6,
+      "name": "Instance-Based Vs Model-Based Learning",
+      "focus": "Instance-Based Vs Model-Based Learning",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "Instance-Based Vs Model-Based Learning | Types of Machine Learning",
+      "ssCount": 0
+    },
+    {
+      "key": "challenges-in-machine-learning",
+      "lectureNum": 7,
+      "name": "Challenges in Machine Learning",
+      "focus": "Challenges in Machine Learning",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "Challenges in Machine Learning | Problems in Machine Learning",
+      "ssCount": 0
+    },
+    {
+      "key": "application-of-machine-learning",
+      "lectureNum": 8,
+      "name": "Application of Machine Learning",
+      "focus": "Application of Machine Learning",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "Application of Machine Learning | Real Life Machine Learning Applications",
+      "ssCount": 0
+    },
+    {
+      "key": "machine-learning-development-life-cycle",
+      "lectureNum": 9,
+      "name": "Machine Learning Development Life Cycle",
+      "focus": "Machine Learning Development Life Cycle",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "Machine Learning Development Life Cycle | MLDLC in Data Science",
+      "ssCount": 0
+    },
+    {
+      "key": "data-engineer-vs-data-analyst-vs-data-scientist-vs-ml-engineer",
+      "lectureNum": 10,
+      "name": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer",
+      "focus": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer | Data Science Job Roles",
+      "ssCount": 0
+    },
+    {
+      "key": "what-are-tensors",
+      "lectureNum": 11,
+      "name": "What are Tensors",
+      "focus": "What are Tensors",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "What are Tensors | Tensor In-depth Explanation | Tensor in Machine Learning",
+      "ssCount": 20
+    },
+    {
+      "key": "installing-anaconda-for-data-science",
+      "lectureNum": 12,
+      "name": "Installing Anaconda For Data Science",
+      "focus": "Installing Anaconda For Data Science",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "Installing Anaconda For Data Science | Jupyter Notebook for Machine Learning | Google Colab for ML",
+      "ssCount": 18
+    },
+    {
+      "key": "end-to-end-toy-project",
+      "lectureNum": 13,
+      "name": "End to End Toy Project",
+      "focus": "End to End Toy Project",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "End to End Toy Project | Day 13 | 100 Days of Machine Learning",
+      "ssCount": 15
+    },
+    {
+      "key": "how-to-frame-a-machine-learning-problem",
+      "lectureNum": 14,
+      "name": "How to Frame a Machine Learning Problem",
+      "focus": "How to Frame a Machine Learning Problem",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "How to Frame a Machine Learning Problem | How to plan a Data Science Project Effectively",
+      "ssCount": 11
+    },
+    {
+      "key": "working-with-csv-files",
+      "lectureNum": 15,
+      "name": "Working with CSV files",
+      "focus": "Working with CSV files",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "Working with CSV files | Day 15 | 100 Days of Machine Learning",
+      "ssCount": 18
+    },
+    {
+      "key": "working-with-json-sql",
+      "lectureNum": 16,
+      "name": "Working with JSON/SQL",
+      "focus": "Working with JSON/SQL",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "Working with JSON/SQL | Day 16 | 100 Days of Machine Learning",
+      "ssCount": 8
+    },
+    {
+      "key": "fetching-data-from-an-api",
+      "lectureNum": 17,
+      "name": "Fetching Data From an API",
+      "focus": "Fetching Data From an API",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "Fetching Data From an API | Day 17 | 100 Days of Machine Learning",
+      "ssCount": 11
+    },
+    {
+      "key": "fetching-data-using-web-scraping",
+      "lectureNum": 18,
+      "name": "Fetching data using Web Scraping",
+      "focus": "Fetching data using Web Scraping",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "Fetching data using Web Scraping | Day 18 | 100 Days of Machine Learning",
+      "ssCount": 18
+    },
+    {
+      "key": "understanding-your-data",
+      "lectureNum": 19,
+      "name": "Understanding Your Data",
+      "focus": "Understanding Your Data",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "Understanding Your Data | Day 19 | 100 Days of Machine Learning",
+      "ssCount": 7
+    },
+    {
+      "key": "eda-using-univariate-analysis",
+      "lectureNum": 20,
+      "name": "EDA using Univariate Analysis",
+      "focus": "EDA using Univariate Analysis",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "EDA using Univariate Analysis | Day 20 | 100 Days of Machine Learning",
+      "ssCount": 15
+    },
+    {
+      "key": "eda-using-bivariate-and-multivariate-analysis",
+      "lectureNum": 21,
+      "name": "EDA using Bivariate and Multivariate Analysis",
+      "focus": "EDA using Bivariate and Multivariate Analysis",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "EDA using Bivariate and Multivariate Analysis | Day 21 | 100 Days of Machine Learning",
+      "ssCount": 18
+    },
+    {
+      "key": "pandas-profiling",
+      "lectureNum": 22,
+      "name": "Pandas Profiling",
+      "focus": "Pandas Profiling",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "Pandas Profiling | Day 22 | 100 Days of Machine Learning",
+      "ssCount": 6
+    },
+    {
+      "key": "what-is-feature-engineering",
+      "lectureNum": 23,
+      "name": "What is Feature Engineering",
+      "focus": "What is Feature Engineering",
+      "subtopics": [
+        "Class imbalance resampling",
+        "Bayesian parameter search",
+        "Optuna studies"
+      ],
+      "siblings": [],
+      "lectureTitle": "What is Feature Engineering | Day 23 | 100 Days of Machine Learning",
+      "ssCount": 12
+    },
+    {
+      "key": "standard-scaler",
+      "lectureNum": 24,
+      "name": "Standardization (StandardScaler)",
+      "focus": "Standardization (StandardScaler)",
+      "subtopics": [
+        "Centering",
+        "Variance Scaling",
+        "Z-Score",
+        "Gaussian Distribution assumptions"
+      ],
+      "siblings": [],
+      "lectureTitle": "Feature Scaling - Standardization | Day 24 | 100 Days of Machine Learning",
+      "ssCount": 15
+    },
+    {
+      "key": "min-max-scaler",
+      "lectureNum": 25,
+      "name": "Normalization (MinMaxScaler)",
+      "focus": "Normalization (MinMaxScaler)",
+      "subtopics": [
+        "Bounding ranges",
+        "Min-Max boundaries",
+        "Non-Gaussian scaling"
+      ],
+      "siblings": [
+        "Robust Scaling (RobustScaler)",
+        "MaxAbs Scaling (MaxAbsScaler)"
+      ],
+      "lectureTitle": "Feature Scaling - Normalization | MinMaxScaling | MaxAbsScaling | RobustScaling",
+      "ssCount": 11
+    },
+    {
+      "key": "robust-scaler",
+      "lectureNum": 25,
+      "name": "Robust Scaling (RobustScaler)",
+      "focus": "Robust Scaling (RobustScaler)",
+      "subtopics": [
+        "Median centering",
+        "IQR scaling",
+        "Outlier resilience"
+      ],
+      "siblings": [
+        "Normalization (MinMaxScaler)",
+        "MaxAbs Scaling (MaxAbsScaler)"
+      ],
+      "lectureTitle": "Feature Scaling - Normalization | MinMaxScaling | MaxAbsScaling | RobustScaling",
+      "ssCount": 11
+    },
+    {
+      "key": "max-abs-scaler",
+      "lectureNum": 25,
+      "name": "MaxAbs Scaling (MaxAbsScaler)",
+      "focus": "MaxAbs Scaling (MaxAbsScaler)",
+      "subtopics": [
+        "Maximum absolute value",
+        "Sparse matrix scaling",
+        "Zero-centering preservation"
+      ],
+      "siblings": [
+        "Normalization (MinMaxScaler)",
+        "Robust Scaling (RobustScaler)"
+      ],
+      "lectureTitle": "Feature Scaling - Normalization | MinMaxScaling | MaxAbsScaling | RobustScaling",
+      "ssCount": 11
+    },
+    {
+      "key": "ordinal-encoder",
+      "lectureNum": 26,
+      "name": "Ordinal Encoding (OrdinalEncoder)",
+      "focus": "Ordinal Encoding (OrdinalEncoder)",
+      "subtopics": [
+        "Rank representation",
+        "Ordinal vs Nominal",
+        "LabelEncoder differences"
+      ],
+      "siblings": [],
+      "lectureTitle": "Encoding Categorical Data | Ordinal Encoding | Label Encoding",
+      "ssCount": 8
+    },
+    {
+      "key": "one-hot-encoder",
+      "lectureNum": 27,
+      "name": "One-Hot Encoding (OneHotEncoder)",
+      "focus": "One-Hot Encoding (OneHotEncoder)",
+      "subtopics": [
+        "Dummy variables",
+        "Nominal features",
+        "Dummy Variable Trap",
+        "Multicollinearity"
+      ],
+      "siblings": [
+        "Target Encoding (TargetEncoder)"
+      ],
+      "lectureTitle": "One Hot Encoding | Handling Categorical Data | Day 27 | 100 Days of Machine Learning",
+      "ssCount": 14
+    },
+    {
+      "key": "target-encoder",
+      "lectureNum": 27,
+      "name": "Target Encoding (TargetEncoder)",
+      "focus": "Target Encoding (TargetEncoder)",
+      "subtopics": [
+        "High Cardinality Encoding",
+        "Mean Encoding",
+        "Target-based encoding",
+        "Modern scikit-learn updates"
+      ],
+      "siblings": [
+        "One-Hot Encoding (OneHotEncoder)"
+      ],
+      "lectureTitle": "One Hot Encoding | Handling Categorical Data | Day 27 | 100 Days of Machine Learning",
+      "ssCount": 14
+    },
+    {
+      "key": "column-transformer",
+      "lectureNum": 28,
+      "name": "Column Transformer (ColumnTransformer)",
+      "focus": "Column Transformer (ColumnTransformer)",
+      "subtopics": [
+        "Parallel preprocessing",
+        "Column subsets",
+        "Passthrough and drop"
+      ],
+      "siblings": [],
+      "lectureTitle": "Column Transformer in Machine Learning | How to use ColumnTransformer in Sklearn",
+      "ssCount": 7
+    },
+    {
+      "key": "pipelines",
+      "lectureNum": 29,
+      "name": "Scikit-Learn Pipelines (Pipeline)",
+      "focus": "Scikit-Learn Pipelines (Pipeline)",
+      "subtopics": [
+        "Sequential workflows",
+        "Data leakage prevention",
+        "Cross-validation integration"
+      ],
+      "siblings": [],
+      "lectureTitle": "Machine Learning Pipelines A-Z | Day 29 | 100 Days of Machine Learning",
+      "ssCount": 22
+    },
+    {
+      "key": "log-transformer",
+      "lectureNum": 30,
+      "name": "Log Transformation",
+      "focus": "Log Transformation",
+      "subtopics": [
+        "Right-skewed data",
+        "Logarithmic scaling",
+        "np.log1p usage",
+        "Skewness correction"
+      ],
+      "siblings": [],
+      "lectureTitle": "Function Transformer | Log Transform | Reciprocal Transform | Square Root Transform",
+      "ssCount": 16
+    },
+    {
+      "key": "power-transformer",
+      "lectureNum": 31,
+      "name": "Power Transformers (Box-Cox & Yeo-Johnson)",
+      "focus": "Power Transformers (Box-Cox & Yeo-Johnson)",
+      "subtopics": [
+        "Lambda search",
+        "Variance stabilization",
+        "Normalizing transformations"
+      ],
+      "siblings": [],
+      "lectureTitle": "Power Transformer | Box - Cox Transform | Yeo - Johnson Transform",
+      "ssCount": 9
+    },
+    {
+      "key": "binning-discretization",
+      "lectureNum": 32,
+      "name": "Binarization & Discretization (Binning)",
+      "focus": "Binarization & Discretization (Binning)",
+      "subtopics": [
+        "Uniform Binning",
+        "Quantile Binning",
+        "K-Means Binning",
+        "Binarizer",
+        "KBinsDiscretizer"
+      ],
+      "siblings": [],
+      "lectureTitle": "Binning and Binarization | Discretization | Quantile Binning | KMeans Binning",
+      "ssCount": 17
+    },
+    {
+      "key": "mixed-variables",
+      "lectureNum": 33,
+      "name": "Handling Mixed Variables",
+      "focus": "Handling Mixed Variables",
+      "subtopics": [
+        "Mixed columns",
+        "Alpha-numeric splitting",
+        "Custom feature extractors"
+      ],
+      "siblings": [],
+      "lectureTitle": "Handling Mixed Variables | Feature Engineering",
+      "ssCount": 6
+    },
+    {
+      "key": "datetime-variables",
+      "lectureNum": 34,
+      "name": "Handling Date & Time Variables",
+      "focus": "Handling Date & Time Variables",
+      "subtopics": [
+        "Datetime extraction",
+        "Cyclical features",
+        "Day of week",
+        "Elapsed time"
+      ],
+      "siblings": [],
+      "lectureTitle": "Handling Date and Time Variables | Day 34 | 100 Days of Machine Learning",
+      "ssCount": 7
+    },
+    {
+      "key": "cca",
+      "lectureNum": 35,
+      "name": "Complete Case Analysis (CCA)",
+      "focus": "Complete Case Analysis (CCA)",
+      "subtopics": [
+        "Listwise deletion",
+        "Row removal",
+        "MCAR assumptions"
+      ],
+      "siblings": [],
+      "lectureTitle": "Handling Missing Data | Part 1 | Complete Case Analysis",
+      "ssCount": 12
+    },
+    {
+      "key": "mean-median-imputer",
+      "lectureNum": 36,
+      "name": "Mean & Median Imputation (SimpleImputer)",
+      "focus": "Mean & Median Imputation (SimpleImputer)",
+      "subtopics": [
+        "Central tendency",
+        "Variance distortion",
+        "Histogram spikes"
+      ],
+      "siblings": [],
+      "lectureTitle": "Handling missing data | Numerical Data | Simple Imputer",
+      "ssCount": 15
+    },
+    {
+      "key": "missing-categorical-imputer",
+      "lectureNum": 37,
+      "name": "Categorical Imputation (SimpleImputer)",
+      "focus": "Categorical Imputation (SimpleImputer)",
+      "subtopics": [
+        "Mode imputation",
+        "Missing label assignment",
+        "Categorical missingness"
+      ],
+      "siblings": [],
+      "lectureTitle": "Handling Missing Categorical Data | Simple Imputer | Most Frequent Imputation | Missing Category Imp",
+      "ssCount": 6
+    },
+    {
+      "key": "missing-indicator",
+      "lectureNum": 38,
+      "name": "Missing Indicator",
+      "focus": "Missing Indicator",
+      "subtopics": [
+        "Missingness indicator",
+        "Flagging features",
+        "Data leakage control"
+      ],
+      "siblings": [],
+      "lectureTitle": "Missing Indicator | Random Sample Imputation | Handling Missing Data Part 4",
+      "ssCount": 18
+    },
+    {
+      "key": "knn-imputer",
+      "lectureNum": 39,
+      "name": "K-Nearest Neighbors Imputation (KNNImputer)",
+      "focus": "K-Nearest Neighbors Imputation (KNNImputer)",
+      "subtopics": [
+        "Distance-based imputation",
+        "Multivariate relationships",
+        "Scaling dependency"
+      ],
+      "siblings": [],
+      "lectureTitle": "KNN Imputer | Multivariate Imputation | Handling Missing Data Part 5",
+      "ssCount": 10
+    },
+    {
+      "key": "iterative-imputer",
+      "lectureNum": 40,
+      "name": "Multivariate Imputation by Chained Equations (MICE / IterativeImputer)",
+      "focus": "Multivariate Imputation by Chained Equations (MICE / IterativeImputer)",
+      "subtopics": [
+        "MICE Algorithm",
+        "Sequential regression",
+        "Bayesian Ridge estimators"
+      ],
+      "siblings": [],
+      "lectureTitle": "Multivariate Imputation by Chained Equations for Missing Value | MICE Algorithm | Iterative Imputer",
+      "ssCount": 8
+    },
+    {
+      "key": "what-are-outliers",
+      "lectureNum": 41,
+      "name": "What are Outliers",
+      "focus": "What are Outliers",
+      "subtopics": [
+        "Standard deviations",
+        "Interquartile range",
+        "Trimming vs Capping"
+      ],
+      "siblings": [],
+      "lectureTitle": "What are Outliers | Outliers in Machine Learning",
+      "ssCount": 8
+    },
+    {
+      "key": "zscore-outlier",
+      "lectureNum": 42,
+      "name": "Z-Score Outlier Method",
+      "focus": "Z-Score Outlier Method",
+      "subtopics": [
+        "Standard deviations",
+        "Normally distributed outliers",
+        "Capping limits"
+      ],
+      "siblings": [],
+      "lectureTitle": "Outlier Detection and Removal using Z-score Method | Handling Outliers Part 2",
+      "ssCount": 7
+    },
+    {
+      "key": "iqr-outlier",
+      "lectureNum": 43,
+      "name": "IQR Outlier Method",
+      "focus": "IQR Outlier Method",
+      "subtopics": [
+        "Interquartile Range",
+        "Skewed data outliers",
+        "Trimming rows"
+      ],
+      "siblings": [],
+      "lectureTitle": "Outlier Detection and Removal using the IQR Method | Handing Outliers Part 3",
+      "ssCount": 6
+    },
+    {
+      "key": "percentile-outlier",
+      "lectureNum": 44,
+      "name": "Percentile Method / Winsorization",
+      "focus": "Percentile Method / Winsorization",
+      "subtopics": [
+        "Percentiles",
+        "Quantile boundaries",
+        "Winsorization capping"
+      ],
+      "siblings": [],
+      "lectureTitle": "Outlier Detection using the Percentile Method | Winsorization Technique",
+      "ssCount": 8
+    },
+    {
+      "key": "feature-construction",
+      "lectureNum": 45,
+      "name": "Feature Construction & Feature Splitting",
+      "focus": "Feature Construction & Feature Splitting",
+      "subtopics": [
+        "Feature mathematics",
+        "String parsing",
+        "Titanic Name splitting",
+        "Family size construction"
+      ],
+      "siblings": [],
+      "lectureTitle": "Feature Construction | Feature Splitting",
+      "ssCount": 6
+    },
+    {
+      "key": "curse-of-dimensionality",
+      "lectureNum": 46,
+      "name": "Curse of Dimensionality",
+      "focus": "Curse of Dimensionality",
+      "subtopics": [
+        "Pipelines",
+        "FunctionTransformer",
+        "PowerTransformer"
+      ],
+      "siblings": [],
+      "lectureTitle": "Curse of Dimensionality",
+      "ssCount": 7
+    },
+    {
+      "key": "pca",
+      "lectureNum": 47,
+      "name": "Principal Component Analysis (PCA)",
+      "focus": "Principal Component Analysis (PCA)",
+      "subtopics": [
+        "Eigenvectors",
+        "Eigenvalues",
+        "Variance maximization",
+        "Scree plot",
+        "Explained variance"
+      ],
+      "siblings": [],
+      "lectureTitle": "Principle Component Analysis  (PCA) | Part 1 | Geometric Intuition",
+      "ssCount": 13
+    },
+    {
+      "key": "principle-component-analysis-pca",
+      "lectureNum": 48,
+      "name": "Principle Component Analysis (PCA)",
+      "focus": "Principle Component Analysis (PCA)",
+      "subtopics": [
+        "Orthogonal projection",
+        "Variance maximization",
+        "Principal components"
+      ],
+      "siblings": [],
+      "lectureTitle": "Principle Component Analysis (PCA) | Part 2 | Problem Formulation and Step by Step Solution",
+      "ssCount": 28
+    },
+    {
+      "key": "principle-component-analysispca",
+      "lectureNum": 49,
+      "name": "Principle Component Analysis(PCA)",
+      "focus": "Principle Component Analysis(PCA)",
+      "subtopics": [
+        "Orthogonal projection",
+        "Variance maximization",
+        "Principal components"
+      ],
+      "siblings": [],
+      "lectureTitle": "Principle Component Analysis(PCA) | Part 3 | Code Example and Visualization",
+      "ssCount": 21
+    },
+    {
+      "key": "simple-linear-regression",
+      "lectureNum": 50,
+      "name": "Simple Linear Regression",
+      "focus": "Simple Linear Regression",
+      "subtopics": [
+        "Cost function minimization",
+        "Gradient update equations",
+        "Overfitting regularization"
+      ],
+      "siblings": [],
+      "lectureTitle": "Simple Linear Regression | Code + Intuition | Simplest Explanation in Hindi",
+      "ssCount": 16
+    },
+    {
+      "key": "simple-lr-math",
+      "lectureNum": 51,
+      "name": "Simple LR Mathematical Formulation",
+      "focus": "Simple LR Mathematical Formulation",
+      "subtopics": [
+        "Cost function minimization",
+        "Gradient update equations",
+        "Overfitting regularization"
+      ],
+      "siblings": [],
+      "lectureTitle": "Simple Linear Regression | Mathematical Formulation | Coding from Scratch",
+      "ssCount": 26
+    },
+    {
+      "key": "regression-metrics",
+      "lectureNum": 52,
+      "name": "Regression Metrics",
+      "focus": "Regression Metrics",
+      "subtopics": [
+        "Cost function minimization",
+        "Gradient update equations",
+        "Overfitting regularization"
+      ],
+      "siblings": [],
+      "lectureTitle": "Regression Metrics | MSE, MAE & RMSE | R2 Score & Adjusted R2 Score",
+      "ssCount": 21
+    },
+    {
+      "key": "linear-regression",
+      "lectureNum": 53,
+      "name": "Linear Regression (Simple & Multiple)",
+      "focus": "Linear Regression (Simple & Multiple)",
+      "subtopics": [
+        "OLS (Ordinary Least Squares)",
+        "Coefficients",
+        "Intercept",
+        "Residuals minimizing"
+      ],
+      "siblings": [],
+      "lectureTitle": "Multiple Linear Regression | Geometric Intuition & Code",
+      "ssCount": 9
+    },
+    {
+      "key": "multiple-linear-regression",
+      "lectureNum": 54,
+      "name": "Multiple Linear Regression",
+      "focus": "Multiple Linear Regression",
+      "subtopics": [
+        "Cost function minimization",
+        "Gradient update equations",
+        "Overfitting regularization"
+      ],
+      "siblings": [],
+      "lectureTitle": "Multiple Linear Regression | Part 2 | Mathematical Formulation From Scratch",
+      "ssCount": 23
+    },
+    {
+      "key": "multiple-lr-scratch",
+      "lectureNum": 55,
+      "name": "Multiple LR Code From Scratch",
+      "focus": "Multiple LR Code From Scratch",
+      "subtopics": [
+        "Cost function minimization",
+        "Gradient update equations",
+        "Overfitting regularization"
+      ],
+      "siblings": [],
+      "lectureTitle": "Multiple Linear Regression | Part 3 | Code From Scratch",
+      "ssCount": 7
+    },
+    {
+      "key": "linear-assumptions",
+      "lectureNum": 56,
+      "name": "Assumptions of Linear Regression",
+      "focus": "Assumptions of Linear Regression",
+      "subtopics": [
+        "Linearity",
+        "Homoscedasticity",
+        "Normality of Residuals",
+        "No Multicollinearity",
+        "No Autocorrelation"
+      ],
+      "siblings": [],
+      "lectureTitle": "What are the main Assumptions of Linear Regression? | Top 5 Assumptions of Linear Regression",
+      "ssCount": 7
+    },
+    {
+      "key": "gradient-descent",
+      "lectureNum": 57,
+      "name": "Gradient Descent Variations",
+      "focus": "Gradient Descent Variations",
+      "subtopics": [
+        "Batch GD",
+        "Stochastic GD (SGD)",
+        "Mini-batch GD",
+        "Learning rate",
+        "Epochs"
+      ],
+      "siblings": [],
+      "lectureTitle": "Gradient Descent From Scratch | End to End Gradient Descent | Gradient Descent Animation",
+      "ssCount": 45
+    },
+    {
+      "key": "batch-gradient-descent-with-code-demo",
+      "lectureNum": 58,
+      "name": "Batch Gradient Descent with Code Demo",
+      "focus": "Batch Gradient Descent with Code Demo",
+      "subtopics": [
+        "Cost function minimization",
+        "Gradient update equations",
+        "Overfitting regularization"
+      ],
+      "siblings": [],
+      "lectureTitle": "Batch Gradient Descent with Code Demo | Simple Explanation in Hindi",
+      "ssCount": 32
+    },
+    {
+      "key": "stochastic-gradient-descent",
+      "lectureNum": 59,
+      "name": "Stochastic Gradient Descent",
+      "focus": "Stochastic Gradient Descent",
+      "subtopics": [
+        "Cost function minimization",
+        "Gradient update equations",
+        "Overfitting regularization"
+      ],
+      "siblings": [],
+      "lectureTitle": "Stochastic Gradient Descent",
+      "ssCount": 24
+    },
+    {
+      "key": "mini-batch-gradient-descent",
+      "lectureNum": 60,
+      "name": "Mini-Batch Gradient Descent",
+      "focus": "Mini-Batch Gradient Descent",
+      "subtopics": [
+        "Cost function minimization",
+        "Gradient update equations",
+        "Overfitting regularization"
+      ],
+      "siblings": [],
+      "lectureTitle": "Mini-Batch Gradient Descent",
+      "ssCount": 10
+    },
+    {
+      "key": "polynomial-regression",
+      "lectureNum": 61,
+      "name": "Polynomial Regression",
+      "focus": "Polynomial Regression",
+      "subtopics": [
+        "Non-linear curves",
+        "PolynomialFeatures",
+        "Interaction terms",
+        "Overfitting degree"
+      ],
+      "siblings": [],
+      "lectureTitle": "Polynomial Regression | Machine Learning",
+      "ssCount": 13
+    },
+    {
+      "key": "bias-variance-trade-off",
+      "lectureNum": 62,
+      "name": "Bias Variance Trade-off",
+      "focus": "Bias Variance Trade-off",
+      "subtopics": [
+        "Cost function minimization",
+        "Gradient update equations",
+        "Overfitting regularization"
+      ],
+      "siblings": [],
+      "lectureTitle": "Bias Variance Trade-off | Overfitting and Underfitting in Machine Learning",
+      "ssCount": 3
+    },
+    {
+      "key": "ridge-regression",
+      "lectureNum": 63,
+      "name": "Ridge Regression (L2 Regularization)",
+      "focus": "Ridge Regression (L2 Regularization)",
+      "subtopics": [
+        "L2 Penalty",
+        "Weight shrinkage",
+        "Multicollinearity solution",
+        "Alpha hyperparameter"
+      ],
+      "siblings": [],
+      "lectureTitle": "Ridge Regression Part 1 | Geometric Intuition and Code | Regularized Linear Models",
+      "ssCount": 9
+    },
+    {
+      "key": "ridge-regression-part-2",
+      "lectureNum": 64,
+      "name": "Ridge Regression Part 2",
+      "focus": "Ridge Regression Part 2",
+      "subtopics": [
+        "Cost function minimization",
+        "Gradient update equations",
+        "Overfitting regularization"
+      ],
+      "siblings": [],
+      "lectureTitle": "Ridge Regression Part 2 | Mathematical Formulation & Code from scratch | Regularized Linear Models",
+      "ssCount": 21
+    },
+    {
+      "key": "ridge-regression-part-3",
+      "lectureNum": 65,
+      "name": "Ridge Regression Part 3",
+      "focus": "Ridge Regression Part 3",
+      "subtopics": [
+        "Cost function minimization",
+        "Gradient update equations",
+        "Overfitting regularization"
+      ],
+      "siblings": [],
+      "lectureTitle": "Ridge Regression Part 3 | Gradient Descent | Regularized Linear Models",
+      "ssCount": 9
+    },
+    {
+      "key": "key-points---ridge-regression",
+      "lectureNum": 66,
+      "name": "Key Points - Ridge Regression",
+      "focus": "Key Points - Ridge Regression",
+      "subtopics": [
+        "Cost function minimization",
+        "Gradient update equations",
+        "Overfitting regularization"
+      ],
+      "siblings": [],
+      "lectureTitle": "5 Key Points - Ridge Regression | Part 4 | Regularized Linear Models",
+      "ssCount": 15
+    },
+    {
+      "key": "lasso-regression",
+      "lectureNum": 67,
+      "name": "Lasso Regression (L1 Regularization)",
+      "focus": "Lasso Regression (L1 Regularization)",
+      "subtopics": [
+        "L1 Penalty",
+        "Sparsity creation",
+        "Feature selection",
+        "Weight zeroing"
+      ],
+      "siblings": [],
+      "lectureTitle": "Lasso Regression | Intuition and Code Sample | Regularized Linear Models",
+      "ssCount": 13
+    },
+    {
+      "key": "why-lasso-regression-creates-sparsity",
+      "lectureNum": 68,
+      "name": "Why Lasso Regression creates sparsity?",
+      "focus": "Why Lasso Regression creates sparsity?",
+      "subtopics": [
+        "Cost function minimization",
+        "Gradient update equations",
+        "Overfitting regularization"
+      ],
+      "siblings": [],
+      "lectureTitle": "Why Lasso Regression creates sparsity?",
+      "ssCount": 12
+    },
+    {
+      "key": "elasticnet-regression",
+      "lectureNum": 69,
+      "name": "ElasticNet Regression",
+      "focus": "ElasticNet Regression",
+      "subtopics": [
+        "L1 + L2 hybrid",
+        "L1 ratio",
+        "Grouping effect"
+      ],
+      "siblings": [],
+      "lectureTitle": "ElasticNet Regression | Intuition and Code Example | Regularized Linear Models",
+      "ssCount": 5
+    },
+    {
+      "key": "logistic-regression",
+      "lectureNum": 70,
+      "name": "Logistic Regression",
+      "focus": "Logistic Regression",
+      "subtopics": [
+        "Perceptron trick",
+        "Sigmoid function",
+        "Log Loss",
+        "Binary Cross Entropy",
+        "Gradient descent scratch"
+      ],
+      "siblings": [],
+      "lectureTitle": "Logistic Regression Part 1 | Perceptron Trick",
+      "ssCount": 15
+    },
+    {
+      "key": "logistic-regression-part-2",
+      "lectureNum": 71,
+      "name": "Logistic Regression Part 2",
+      "focus": "Logistic Regression Part 2",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Logistic Regression Part 2 | Perceptron Trick Code",
+      "ssCount": 8
+    },
+    {
+      "key": "logistic-regression-part-3",
+      "lectureNum": 72,
+      "name": "Logistic Regression Part 3",
+      "focus": "Logistic Regression Part 3",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Logistic Regression Part 3 | Sigmoid Function | 100 Days of ML",
+      "ssCount": 20
+    },
+    {
+      "key": "logistic-regression-part-4",
+      "lectureNum": 73,
+      "name": "Logistic Regression Part 4",
+      "focus": "Logistic Regression Part 4",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Logistic Regression Part 4 | Loss Function | Maximum Likelihood | Binary Cross Entropy",
+      "ssCount": 14
+    },
+    {
+      "key": "derivative-of-sigmoid-function",
+      "lectureNum": 74,
+      "name": "Derivative of Sigmoid Function",
+      "focus": "Derivative of Sigmoid Function",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Derivative of Sigmoid Function",
+      "ssCount": 2
+    },
+    {
+      "key": "logistic-regression-part-5",
+      "lectureNum": 75,
+      "name": "Logistic Regression Part 5",
+      "focus": "Logistic Regression Part 5",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Logistic Regression Part 5 | Gradient Descent & Code From Scratch",
+      "ssCount": 18
+    },
+    {
+      "key": "accuracy-and-confusion-matrix",
+      "lectureNum": 76,
+      "name": "Accuracy and Confusion Matrix",
+      "focus": "Accuracy and Confusion Matrix",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Accuracy and Confusion Matrix | Type 1 and Type 2 Errors | Classification Metrics Part 1",
+      "ssCount": 16
+    },
+    {
+      "key": "precision-recall-and-f1-score",
+      "lectureNum": 77,
+      "name": "Precision, Recall and F1 Score",
+      "focus": "Precision, Recall and F1 Score",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Precision, Recall and F1 Score | Classification Metrics Part 2",
+      "ssCount": 21
+    },
+    {
+      "key": "roc-curve-in-machine-learning",
+      "lectureNum": 78,
+      "name": "ROC Curve in Machine Learning",
+      "focus": "ROC Curve in Machine Learning",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "ROC Curve in Machine Learning | ROC-AUC in Machine Learning Simplified | CampusX",
+      "ssCount": 35
+    },
+    {
+      "key": "softmax-regression",
+      "lectureNum": 79,
+      "name": "Softmax Regression (Multinomial Logistic Regression)",
+      "focus": "Softmax Regression (Multinomial Logistic Regression)",
+      "subtopics": [
+        "Multiclass classification",
+        "Softmax activation",
+        "Logits",
+        "Cross Entropy Loss"
+      ],
+      "siblings": [],
+      "lectureTitle": "Softmax Regression || Multinomial Logistic Regression || Logistic Regression Part 6",
+      "ssCount": 17
+    },
+    {
+      "key": "polynomial-features-in-logistic-regression",
+      "lectureNum": 80,
+      "name": "Polynomial Features in Logistic Regression",
+      "focus": "Polynomial Features in Logistic Regression",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Polynomial Features in Logistic Regression | Non Linear Logistic Regression | Logistic Regression 7",
+      "ssCount": 4
+    },
+    {
+      "key": "logistic-hyperparameters",
+      "lectureNum": 81,
+      "name": "Logistic Regression Hyperparameters & Polynomials",
+      "focus": "Logistic Regression Hyperparameters & Polynomials",
+      "subtopics": [
+        "Solver types",
+        "C penalty parameter",
+        "Polynomial features in classification"
+      ],
+      "siblings": [],
+      "lectureTitle": "Logistic Regression Hyperparameters || Logistic Regression Part 8",
+      "ssCount": 6
+    },
+    {
+      "key": "naive-bayes-classifier",
+      "lectureNum": 82,
+      "name": "Naive Bayes Classifier",
+      "focus": "Naive Bayes Classifier",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Naive Bayes Classifier | Part 1 | Conditional Probability",
+      "ssCount": 4
+    },
+    {
+      "key": "naive-bayes-independent",
+      "lectureNum": 83,
+      "name": "Naive Bayes: Independent Events",
+      "focus": "Naive Bayes: Independent Events",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Naive Bayes Classifier | Part 2 | Independent Events in Probability",
+      "ssCount": 3
+    },
+    {
+      "key": "naive-bayes-mutually-exclusive",
+      "lectureNum": 84,
+      "name": "Naive Bayes: Mutually Exclusive",
+      "focus": "Naive Bayes: Mutually Exclusive",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Naive Bayes Classifier | Part 3 | Mutually Exclusive Events",
+      "ssCount": 4
+    },
+    {
+      "key": "naive-bayes-bayes-theorem",
+      "lectureNum": 85,
+      "name": "Naive Bayes: Bayes Theorem",
+      "focus": "Naive Bayes: Bayes Theorem",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Naive Bayes Classifier | Part 4 | Bayes Theorem in Probability",
+      "ssCount": 2
+    },
+    {
+      "key": "naive-bayes-theorem-problems",
+      "lectureNum": 86,
+      "name": "Naive Bayes: Bayes Problems",
+      "focus": "Naive Bayes: Bayes Problems",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Naive Bayes Classifier | Part 5 | Problem based upon Bayes Theorem",
+      "ssCount": 4
+    },
+    {
+      "key": "naive-bayes-intuition",
+      "lectureNum": 87,
+      "name": "Naive Bayes Classifier Intuition",
+      "focus": "Naive Bayes Classifier Intuition",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Naive Bayes Classifier | Part 6 | Intuition",
+      "ssCount": 7
+    },
+    {
+      "key": "naive-bayes",
+      "lectureNum": 88,
+      "name": "Naive Bayes Classifier",
+      "focus": "Naive Bayes Classifier",
+      "subtopics": [
+        "Bayes Theorem",
+        "Conditional Independence",
+        "GaussianNB",
+        "MultinomialNB",
+        "BernoulliNB",
+        "Laplace Smoothing"
+      ],
+      "siblings": [],
+      "lectureTitle": "Naive Bayes Classifier | Part 7 | Mathematics behind Naive Bayes Algorithm",
+      "ssCount": 9
+    },
+    {
+      "key": "naive-bayes-code-example",
+      "lectureNum": 89,
+      "name": "Naive Bayes Simple Code",
+      "focus": "Naive Bayes Simple Code",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Naive Bayes Classifier | Part 8 | Simple Example Code",
+      "ssCount": 7
+    },
+    {
+      "key": "naive-bayes-part-9",
+      "lectureNum": 90,
+      "name": "Naive Bayes Part 9",
+      "focus": "Naive Bayes Part 9",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Naive Bayes Part 9 | Handling Numerical Data",
+      "ssCount": 4
+    },
+    {
+      "key": "knn-classifier",
+      "lectureNum": 91,
+      "name": "K-Nearest Neighbors (KNN)",
+      "focus": "K-Nearest Neighbors (KNN)",
+      "subtopics": [
+        "Euclidean distance",
+        "Lazy learning",
+        "K hyperparameter selection"
+      ],
+      "siblings": [],
+      "lectureTitle": "What is K Nearest Neighbors? | KNN Explained in Hindi | Simple Overview in 1 Video | CampusX",
+      "ssCount": 22
+    },
+    {
+      "key": "svm",
+      "lectureNum": 92,
+      "name": "Support Vector Machines (SVC & SVR)",
+      "focus": "Support Vector Machines (SVC & SVR)",
+      "subtopics": [
+        "Hard Margin",
+        "Soft Margin",
+        "Support Vectors",
+        "Kernel Trick",
+        "RBF Kernel",
+        "SVR Epsilon-insensitive tube"
+      ],
+      "siblings": [],
+      "lectureTitle": "Support Vector Machines | Geometric Intuition",
+      "ssCount": 5
+    },
+    {
+      "key": "mathematics-of-svm",
+      "lectureNum": 93,
+      "name": "Mathematics of SVM",
+      "focus": "Mathematics of SVM",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Mathematics of SVM | Support Vector Machines | Hard margin SVM",
+      "ssCount": 17
+    },
+    {
+      "key": "mathematics-of-support-vector-machine",
+      "lectureNum": 94,
+      "name": "Mathematics of Support Vector Machine",
+      "focus": "Mathematics of Support Vector Machine",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Mathematics of Support Vector Machine | Soft Margin SVM",
+      "ssCount": 7
+    },
+    {
+      "key": "kernel-trick-in-svm",
+      "lectureNum": 95,
+      "name": "Kernel Trick in SVM",
+      "focus": "Kernel Trick in SVM",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Kernel Trick in SVM | Geometric Intuition",
+      "ssCount": 3
+    },
+    {
+      "key": "svm-kernel-code",
+      "lectureNum": 96,
+      "name": "SVM Kernel Trick Code Example",
+      "focus": "SVM Kernel Trick Code Example",
+      "subtopics": [
+        "Probability thresholding",
+        "Decision boundaries",
+        "Hyperparameter tuning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Kernel Trick in SVM | Code Example",
+      "ssCount": 6
+    },
+    {
+      "key": "decision-tree",
+      "lectureNum": 97,
+      "name": "Decision Trees",
+      "focus": "Decision Trees",
+      "subtopics": [
+        "Entropy",
+        "Gini Impurity",
+        "Information Gain",
+        "Pruning",
+        "Cost Complexity Pruning"
+      ],
+      "siblings": [],
+      "lectureTitle": "Decision Trees Geometric Intuition | Entropy | Gini impurity | Information Gain",
+      "ssCount": 28
+    },
+    {
+      "key": "decision-trees---hyperparameters",
+      "lectureNum": 98,
+      "name": "Decision Trees - Hyperparameters",
+      "focus": "Decision Trees - Hyperparameters",
+      "subtopics": [
+        "Node splitting criteria",
+        "Tree pruning methods",
+        "Feature splits visualization"
+      ],
+      "siblings": [],
+      "lectureTitle": "Decision Trees - Hyperparameters | Overfitting and Underfitting in Decision Trees",
+      "ssCount": 13
+    },
+    {
+      "key": "regression-trees",
+      "lectureNum": 99,
+      "name": "Regression Trees",
+      "focus": "Regression Trees",
+      "subtopics": [
+        "Node splitting criteria",
+        "Tree pruning methods",
+        "Feature splits visualization"
+      ],
+      "siblings": [],
+      "lectureTitle": "Regression Trees | Decision Trees Part 3",
+      "ssCount": 17
+    },
+    {
+      "key": "dtreeviz",
+      "lectureNum": 100,
+      "name": "dtreeviz Visualizations",
+      "focus": "dtreeviz Visualizations",
+      "subtopics": [
+        "Tree plots",
+        "Decision boundaries",
+        "Leaf node details"
+      ],
+      "siblings": [],
+      "lectureTitle": "Awesome Decision Tree Visualization using dtreeviz library",
+      "ssCount": 9
+    },
+    {
+      "key": "introduction-to-ensemble-learning",
+      "lectureNum": 101,
+      "name": "Introduction to Ensemble Learning",
+      "focus": "Introduction to Ensemble Learning",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "Introduction to Ensemble Learning | Ensemble Techniques in Machine Learning",
+      "ssCount": 18
+    },
+    {
+      "key": "voting-ensemble-intro",
+      "lectureNum": 102,
+      "name": "Voting Ensemble: Core Idea",
+      "focus": "Voting Ensemble: Core Idea",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "Voting Ensemble |  Introduction and Core Idea | Part 1",
+      "ssCount": 8
+    },
+    {
+      "key": "voting-ensemble",
+      "lectureNum": 103,
+      "name": "Voting Ensemble",
+      "focus": "Voting Ensemble",
+      "subtopics": [
+        "Hard Voting",
+        "Soft Voting",
+        "Model averaging",
+        "Heterogeneous ensembles"
+      ],
+      "siblings": [],
+      "lectureTitle": "Voting Ensemble | Classification | Voting Classifier | Hard Voting Vs Soft Voting | Part 2",
+      "ssCount": 11
+    },
+    {
+      "key": "voting-ensemble-regression",
+      "lectureNum": 104,
+      "name": "Voting Ensemble for Regression",
+      "focus": "Voting Ensemble for Regression",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "Voting Ensemble | Regression | Part 3",
+      "ssCount": 5
+    },
+    {
+      "key": "bagging",
+      "lectureNum": 105,
+      "name": "Bagging",
+      "focus": "Bagging",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "Bagging | Introduction | Part 1",
+      "ssCount": 15
+    },
+    {
+      "key": "bagging-ensemble",
+      "lectureNum": 106,
+      "name": "Bagging & Pasting",
+      "focus": "Bagging & Pasting",
+      "subtopics": [
+        "Bootstrap aggregating",
+        "Pasting (no replacement)",
+        "Random Patches",
+        "Random Subspaces",
+        "Out-of-Bag validation"
+      ],
+      "siblings": [],
+      "lectureTitle": "Bagging Ensemble | Part 2 | Bagging Classifiers",
+      "ssCount": 10
+    },
+    {
+      "key": "bagging-ensemble-regression",
+      "lectureNum": 107,
+      "name": "Bagging Ensemble for Regression",
+      "focus": "Bagging Ensemble for Regression",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "Bagging Ensemble | Part 3 | Bagging Regressor",
+      "ssCount": 5
+    },
+    {
+      "key": "random-forest",
+      "lectureNum": 108,
+      "name": "Random Forest",
+      "focus": "Random Forest",
+      "subtopics": [
+        "Tree Bagging",
+        "Feature Bagging",
+        "OOB evaluation",
+        "Feature Importance"
+      ],
+      "siblings": [],
+      "lectureTitle": "Introduction to Random Forest | Intuition behind the Algorithm",
+      "ssCount": 15
+    },
+    {
+      "key": "how-random-forest-performs-so-well-bias-variance-trade-off-in-random-forest",
+      "lectureNum": 109,
+      "name": "How Random Forest Performs So Well? Bias Variance Trade-Off in Random Forest",
+      "focus": "How Random Forest Performs So Well? Bias Variance Trade-Off in Random Forest",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "How Random Forest Performs So Well? Bias Variance Trade-Off in Random Forest",
+      "ssCount": 6
+    },
+    {
+      "key": "bagging-vs-random-forest",
+      "lectureNum": 110,
+      "name": "Bagging Vs Random Forest",
+      "focus": "Bagging Vs Random Forest",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "Bagging Vs Random Forest | What is the difference between Bagging and Random Forest | Very Important",
+      "ssCount": 5
+    },
+    {
+      "key": "random-forest-hyper-parameters",
+      "lectureNum": 111,
+      "name": "Random Forest Hyper-parameters",
+      "focus": "Random Forest Hyper-parameters",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "Random Forest Hyper-parameters",
+      "ssCount": 7
+    },
+    {
+      "key": "hyperparameter-tuning-random-forest-using-gridsearchcv-and-randomizedsearchcv",
+      "lectureNum": 112,
+      "name": "Hyperparameter Tuning Random Forest using GridSearchCV and RandomizedSearchCV",
+      "focus": "Hyperparameter Tuning Random Forest using GridSearchCV and RandomizedSearchCV",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "Hyperparameter Tuning Random Forest using GridSearchCV and RandomizedSearchCV | Code Example",
+      "ssCount": 5
+    },
+    {
+      "key": "oob-score",
+      "lectureNum": 113,
+      "name": "OOB Score",
+      "focus": "OOB Score",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "OOB Score | Out of Bag Evaluation in Random Forest | Machine Learning",
+      "ssCount": 3
+    },
+    {
+      "key": "feature-importance-using-random-forest-and-decision-trees",
+      "lectureNum": 114,
+      "name": "Feature Importance using Random Forest and Decision Trees",
+      "focus": "Feature Importance using Random Forest and Decision Trees",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "Feature Importance using Random Forest and Decision Trees | How is Feature Importance calculated",
+      "ssCount": 13
+    },
+    {
+      "key": "adaboost",
+      "lectureNum": 115,
+      "name": "AdaBoost (Adaptive Boosting)",
+      "focus": "AdaBoost (Adaptive Boosting)",
+      "subtopics": [
+        "Sequential boosting",
+        "Decision stumps",
+        "Sample weights update",
+        "Learning rate decay"
+      ],
+      "siblings": [],
+      "lectureTitle": "How Adaboost Classifier Works? | Geometric Intuition",
+      "ssCount": 8
+    },
+    {
+      "key": "adaboost---a-step-by-step-explanation",
+      "lectureNum": 116,
+      "name": "AdaBoost - A Step by Step Explanation",
+      "focus": "AdaBoost - A Step by Step Explanation",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "AdaBoost - A Step by Step Explanation",
+      "ssCount": 9
+    },
+    {
+      "key": "adaboost-algorithm",
+      "lectureNum": 117,
+      "name": "AdaBoost Algorithm",
+      "focus": "AdaBoost Algorithm",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "AdaBoost Algorithm | Code from Scratch",
+      "ssCount": 8
+    },
+    {
+      "key": "adaboost-hyperparameters",
+      "lectureNum": 118,
+      "name": "AdaBoost Hyperparameters",
+      "focus": "AdaBoost Hyperparameters",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "AdaBoost Hyperparameters | GridSearchCV in Adaboost",
+      "ssCount": 5
+    },
+    {
+      "key": "bagging-vs-boosting",
+      "lectureNum": 119,
+      "name": "Bagging Vs Boosting",
+      "focus": "Bagging Vs Boosting",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "Bagging Vs Boosting | What is the difference between Bagging and Boosting",
+      "ssCount": 3
+    },
+    {
+      "key": "gradient-boosting",
+      "lectureNum": 120,
+      "name": "Gradient Boosting (GBM)",
+      "focus": "Gradient Boosting (GBM)",
+      "subtopics": [
+        "Pseudo-residuals",
+        "Loss minimization",
+        "Shrinkage",
+        "GBDT"
+      ],
+      "siblings": [],
+      "lectureTitle": "Gradient Boosting Explained | How Gradient Boosting Works?",
+      "ssCount": 16
+    },
+    {
+      "key": "gradient-boosting-regression-part-2",
+      "lectureNum": 121,
+      "name": "Gradient Boosting Regression Part 2",
+      "focus": "Gradient Boosting Regression Part 2",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "Gradient Boosting Regression Part 2 | Mathematics of Gradient Boosting",
+      "ssCount": 28
+    },
+    {
+      "key": "gradient-boosting-for-classification",
+      "lectureNum": 122,
+      "name": "Gradient Boosting for Classification",
+      "focus": "Gradient Boosting for Classification",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "Gradient Boosting for Classification | Geometric Intuition | CampusX",
+      "ssCount": 32
+    },
+    {
+      "key": "xgboost",
+      "lectureNum": 123,
+      "name": "XGBoost (Extreme Gradient Boosting)",
+      "focus": "XGBoost (Extreme Gradient Boosting)",
+      "subtopics": [
+        "Regularized Boosting",
+        "L1/L2 weights penalty",
+        "Sparsity-aware splitting",
+        "Parallel tree construction"
+      ],
+      "siblings": [],
+      "lectureTitle": "Introduction to XGBOOST | Machine Learning | CampusX",
+      "ssCount": 24
+    },
+    {
+      "key": "xgboost-for-regression",
+      "lectureNum": 124,
+      "name": "XGBoost for Regression",
+      "focus": "XGBoost for Regression",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "XGBoost for Regression | XGBoost Part 2 | CampusX",
+      "ssCount": 23
+    },
+    {
+      "key": "xgboost-for-classification",
+      "lectureNum": 125,
+      "name": "XGBoost For Classification",
+      "focus": "XGBoost For Classification",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "XGBoost For Classification | How XGBoost works on Classification Problems | CampusX",
+      "ssCount": 19
+    },
+    {
+      "key": "the-maths-behind-xgboost",
+      "lectureNum": 126,
+      "name": "The Maths Behind XGBoost",
+      "focus": "The Maths Behind XGBoost",
+      "subtopics": [
+        "Bagging and pasting",
+        "Boosting estimators",
+        "Stacking meta-models"
+      ],
+      "siblings": [],
+      "lectureTitle": "The Maths Behind XGBoost | Machine Learning | CampusX",
+      "ssCount": 58
+    },
+    {
+      "key": "stacking",
+      "lectureNum": 127,
+      "name": "Stacking & Blending",
+      "focus": "Stacking & Blending",
+      "subtopics": [
+        "Meta-learning",
+        "Heterogeneous classifiers",
+        "Out-of-fold cross validation"
+      ],
+      "siblings": [],
+      "lectureTitle": "Stacking and Blending Ensembles",
+      "ssCount": 17
+    },
+    {
+      "key": "kmeans",
+      "lectureNum": 128,
+      "name": "K-Means Clustering",
+      "focus": "K-Means Clustering",
+      "subtopics": [
+        "Euclidean centroids",
+        "Elbow method",
+        "Silhouette score",
+        "K-Means++ initialization"
+      ],
+      "siblings": [],
+      "lectureTitle": "K-Means Clustering Algorithm | Geometric Intuition | Clustering | Unsupervised Learning",
+      "ssCount": 11
+    },
+    {
+      "key": "k-means-clustering-algorithm-in-python",
+      "lectureNum": 129,
+      "name": "K-Means Clustering Algorithm in Python",
+      "focus": "K-Means Clustering Algorithm in Python",
+      "subtopics": [
+        "Centroid localization",
+        "Density thresholds",
+        "Silhouette clustering quality"
+      ],
+      "siblings": [],
+      "lectureTitle": "K-Means Clustering Algorithm in Python | Practical Example | Student Clustering Example | sklearn",
+      "ssCount": 4
+    },
+    {
+      "key": "k-means-clustering-algorithm-from-scratch-in-python",
+      "lectureNum": 130,
+      "name": "K-Means Clustering Algorithm From Scratch In Python",
+      "focus": "K-Means Clustering Algorithm From Scratch In Python",
+      "subtopics": [
+        "Centroid localization",
+        "Density thresholds",
+        "Silhouette clustering quality"
+      ],
+      "siblings": [],
+      "lectureTitle": "K-Means Clustering Algorithm From Scratch In Python | ML Algorithms From Scratch",
+      "ssCount": 16
+    },
+    {
+      "key": "agglomerative-hierarchical-clustering",
+      "lectureNum": 131,
+      "name": "Agglomerative Hierarchical Clustering",
+      "focus": "Agglomerative Hierarchical Clustering",
+      "subtopics": [
+        "Centroid localization",
+        "Density thresholds",
+        "Silhouette clustering quality"
+      ],
+      "siblings": [],
+      "lectureTitle": "Agglomerative Hierarchical Clustering | Python Code Example",
+      "ssCount": 18
+    },
+    {
+      "key": "dbscan",
+      "lectureNum": 132,
+      "name": "DBSCAN Clustering",
+      "focus": "DBSCAN Clustering",
+      "subtopics": [
+        "Density-based clustering",
+        "Eps radius",
+        "MinSamples",
+        "Core points",
+        "Border points",
+        "Noise detection",
+        "K-Distance plot"
+      ],
+      "siblings": [],
+      "lectureTitle": "DBSCAN Clustering Algorithms | Density Based Clustering | How DBSCAN Works | CampusX",
+      "ssCount": 16
+    },
+    {
+      "key": "smote",
+      "lectureNum": 133,
+      "name": "SMOTE (Synthetic Minority Over-sampling)",
+      "focus": "SMOTE (Synthetic Minority Over-sampling)",
+      "subtopics": [
+        "Class Imbalance",
+        "Synthetic interpolation",
+        "imblearn Pipelines",
+        "Over-optimistic evaluation"
+      ],
+      "siblings": [],
+      "lectureTitle": "Imbalanced Data in Machine Learning | Undersampling | Oversampling | SMOTE",
+      "ssCount": 24
+    },
+    {
+      "key": "optuna",
+      "lectureNum": 134,
+      "name": "Bayesian Optimization (Optuna)",
+      "focus": "Bayesian Optimization (Optuna)",
+      "subtopics": [
+        "Bayesian hyperparameter optimization",
+        "Dynamic search spaces",
+        "Trial pruning",
+        "Objective functions"
+      ],
+      "siblings": [],
+      "lectureTitle": "Hyperparameter Tuning using Optuna | Bayesian Optimization using Optuna",
+      "ssCount": 28
+    }
+  ],
+  "ssByLec": {
+    "11": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "12": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "13": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "14": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "15": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "16": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "17": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "18": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "19": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg"
+    ],
+    "20": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "21": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "22": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg"
+    ],
+    "23": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "24": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "25": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "26": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "27": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "28": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg"
+    ],
+    "29": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "30": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "31": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "32": [
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_960.jpg"
+    ],
+    "33": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg"
+    ],
+    "34": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg"
+    ],
+    "35": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "36": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "37": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg"
+    ],
+    "38": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "39": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_240.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "40": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_960.jpg"
+    ],
+    "41": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "42": [
+      "frame_120.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "43": [
+      "frame_120.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg"
+    ],
+    "44": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "45": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg"
+    ],
+    "46": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg"
+    ],
+    "47": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "48": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_2760.jpg",
+      "frame_2880.jpg",
+      "frame_3000.jpg",
+      "frame_3120.jpg",
+      "frame_3240.jpg",
+      "frame_3360.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "49": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "50": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "51": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_2760.jpg",
+      "frame_2880.jpg",
+      "frame_3000.jpg",
+      "frame_3120.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "52": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "53": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "54": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_2760.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "55": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg"
+    ],
+    "56": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "57": [
+      "frame_120.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_2760.jpg",
+      "frame_2880.jpg",
+      "frame_3000.jpg",
+      "frame_3120.jpg",
+      "frame_3240.jpg",
+      "frame_3360.jpg",
+      "frame_3480.jpg",
+      "frame_360.jpg",
+      "frame_3960.jpg",
+      "frame_4200.jpg",
+      "frame_4320.jpg",
+      "frame_4440.jpg",
+      "frame_4560.jpg",
+      "frame_4680.jpg",
+      "frame_480.jpg",
+      "frame_4800.jpg",
+      "frame_4920.jpg",
+      "frame_5040.jpg",
+      "frame_5160.jpg",
+      "frame_5280.jpg",
+      "frame_5400.jpg",
+      "frame_5520.jpg",
+      "frame_5640.jpg",
+      "frame_5760.jpg",
+      "frame_5880.jpg",
+      "frame_6000.jpg",
+      "frame_6240.jpg",
+      "frame_6360.jpg",
+      "frame_6600.jpg",
+      "frame_6960.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg"
+    ],
+    "58": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_2760.jpg",
+      "frame_2880.jpg",
+      "frame_3000.jpg",
+      "frame_3120.jpg",
+      "frame_3240.jpg",
+      "frame_3360.jpg",
+      "frame_3480.jpg",
+      "frame_360.jpg",
+      "frame_3600.jpg",
+      "frame_3720.jpg",
+      "frame_3840.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "59": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_2760.jpg",
+      "frame_2880.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "60": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "61": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "62": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg"
+    ],
+    "63": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "64": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "65": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "66": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "67": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_240.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "68": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "69": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg"
+    ],
+    "70": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_2760.jpg",
+      "frame_960.jpg"
+    ],
+    "71": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "72": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "73": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "74": [
+      "frame_120.jpg",
+      "frame_240.jpg"
+    ],
+    "75": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "76": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "77": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "78": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_2760.jpg",
+      "frame_2880.jpg",
+      "frame_3000.jpg",
+      "frame_3120.jpg",
+      "frame_3240.jpg",
+      "frame_3360.jpg",
+      "frame_3480.jpg",
+      "frame_360.jpg",
+      "frame_3600.jpg",
+      "frame_3720.jpg",
+      "frame_3840.jpg",
+      "frame_3960.jpg",
+      "frame_4080.jpg",
+      "frame_4200.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "79": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1440.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "80": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg"
+    ],
+    "81": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg"
+    ],
+    "82": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg"
+    ],
+    "83": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg"
+    ],
+    "84": [
+      "frame_21.jpg",
+      "frame_43.jpg",
+      "frame_65.jpg",
+      "frame_86.jpg"
+    ],
+    "85": [
+      "frame_120.jpg",
+      "frame_240.jpg"
+    ],
+    "86": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg"
+    ],
+    "87": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg"
+    ],
+    "88": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "89": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg"
+    ],
+    "90": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg"
+    ],
+    "91": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_2760.jpg",
+      "frame_2880.jpg",
+      "frame_3000.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_960.jpg"
+    ],
+    "92": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg"
+    ],
+    "93": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "94": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg"
+    ],
+    "95": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg"
+    ],
+    "96": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg"
+    ],
+    "97": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_2880.jpg",
+      "frame_3000.jpg",
+      "frame_3120.jpg",
+      "frame_3240.jpg",
+      "frame_3360.jpg",
+      "frame_3480.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "98": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "99": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "100": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "101": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "102": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "103": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "104": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg"
+    ],
+    "105": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "106": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "107": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg"
+    ],
+    "108": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "109": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg"
+    ],
+    "110": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg"
+    ],
+    "111": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg"
+    ],
+    "112": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg"
+    ],
+    "113": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg"
+    ],
+    "114": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "115": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "116": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "117": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "118": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg"
+    ],
+    "119": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg"
+    ],
+    "120": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "121": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_2760.jpg",
+      "frame_2880.jpg",
+      "frame_3000.jpg",
+      "frame_3120.jpg",
+      "frame_3240.jpg",
+      "frame_3360.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "122": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_2760.jpg",
+      "frame_2880.jpg",
+      "frame_3000.jpg",
+      "frame_3120.jpg",
+      "frame_3240.jpg",
+      "frame_3360.jpg",
+      "frame_3480.jpg",
+      "frame_360.jpg",
+      "frame_3600.jpg",
+      "frame_3720.jpg",
+      "frame_3840.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "123": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_2640.jpg",
+      "frame_2760.jpg",
+      "frame_3120.jpg",
+      "frame_3360.jpg",
+      "frame_3480.jpg",
+      "frame_3600.jpg",
+      "frame_3720.jpg",
+      "frame_3840.jpg",
+      "frame_4320.jpg",
+      "frame_4440.jpg",
+      "frame_4560.jpg",
+      "frame_4680.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_960.jpg"
+    ],
+    "124": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_2760.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "125": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "126": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_2760.jpg",
+      "frame_2880.jpg",
+      "frame_3000.jpg",
+      "frame_3120.jpg",
+      "frame_3240.jpg",
+      "frame_3360.jpg",
+      "frame_3480.jpg",
+      "frame_360.jpg",
+      "frame_3600.jpg",
+      "frame_3720.jpg",
+      "frame_3840.jpg",
+      "frame_3960.jpg",
+      "frame_4080.jpg",
+      "frame_4200.jpg",
+      "frame_4320.jpg",
+      "frame_4440.jpg",
+      "frame_4560.jpg",
+      "frame_4680.jpg",
+      "frame_480.jpg",
+      "frame_4800.jpg",
+      "frame_4920.jpg",
+      "frame_5040.jpg",
+      "frame_5160.jpg",
+      "frame_5280.jpg",
+      "frame_5400.jpg",
+      "frame_5520.jpg",
+      "frame_5640.jpg",
+      "frame_5760.jpg",
+      "frame_5880.jpg",
+      "frame_600.jpg",
+      "frame_6000.jpg",
+      "frame_6120.jpg",
+      "frame_6240.jpg",
+      "frame_6360.jpg",
+      "frame_6480.jpg",
+      "frame_6600.jpg",
+      "frame_6720.jpg",
+      "frame_6840.jpg",
+      "frame_6960.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "127": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "128": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "129": [
+      "frame_120.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg"
+    ],
+    "130": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "131": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "132": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_240.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ],
+    "133": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_2760.jpg",
+      "frame_2880.jpg",
+      "frame_3120.jpg",
+      "frame_3240.jpg",
+      "frame_3360.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg"
+    ],
+    "134": [
+      "frame_1080.jpg",
+      "frame_120.jpg",
+      "frame_1200.jpg",
+      "frame_1320.jpg",
+      "frame_1440.jpg",
+      "frame_1560.jpg",
+      "frame_1680.jpg",
+      "frame_1800.jpg",
+      "frame_1920.jpg",
+      "frame_2040.jpg",
+      "frame_2160.jpg",
+      "frame_2280.jpg",
+      "frame_240.jpg",
+      "frame_2400.jpg",
+      "frame_2520.jpg",
+      "frame_2640.jpg",
+      "frame_2760.jpg",
+      "frame_2880.jpg",
+      "frame_3120.jpg",
+      "frame_3240.jpg",
+      "frame_3360.jpg",
+      "frame_3480.jpg",
+      "frame_360.jpg",
+      "frame_480.jpg",
+      "frame_600.jpg",
+      "frame_720.jpg",
+      "frame_840.jpg",
+      "frame_960.jpg"
+    ]
+  }
+}

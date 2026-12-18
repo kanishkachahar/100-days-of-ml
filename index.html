@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusX ML Companion — Quick Reference &amp; Cheat Sheet</title>
+  <meta name="description" content="Interactive Machine Learning cheat sheet covering feature scaling, categorical encoding, imputation, outliers, transformers, regression, classification, ensembles, clustering, and Optuna — based on CampusX 100 Days of ML.">
+  <meta name="theme-color" content="#f4e9e3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1a120b" media="(prefers-color-scheme: dark)">
+  <meta name="robots" content="index, follow">
+  <!-- Open Graph -->
+  <meta property="og:title" content="CampusX ML Companion — 100 Days of ML Cheat Sheet">
+  <meta property="og:description" content="Interactive study companion for CampusX 100 Days of ML: 137 concept cards, rich notes, Mermaid diagrams, KaTeX math, Decision Wizard, and Reading Mode.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kanishkachahar.github.io/100-days-of-ml/">
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- KaTeX for LaTeX math in notes -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+  <!-- marked for markdown notes -->
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.0/marked.min.js"></script>
+  <!-- Mermaid for network/architecture diagrams in notes -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+  <script>
+    if (window.mermaid) {
+      const dark = localStorage.getItem('ml-theme') === 'dark';
+      mermaid.initialize({
+        startOnLoad: false,
+        theme: dark ? 'dark' : 'default',
+        securityLevel: 'strict',
+        flowchart: { htmlLabels: true, curve: 'basis' },
+        themeVariables: { fontFamily: "'Plus Jakarta Sans', sans-serif" }
+      });
+    }
+  </script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo-icon">
+          <i data-lucide="brain-circuit"></i>
+        </div>
+        <div>
+          <h2>ML Companion</h2>
+          <span>CampusX 100 Days of ML</span>
+        </div>
+        <button class="sidebar-collapse-btn" id="sidebar-collapse-btn" aria-label="Hide sidebar" title="Hide sidebar ( [ )">
+          <i data-lucide="panel-left-close"></i>
+        </button>
+      </div>
+
+      <nav class="nav-menu">
+        <button class="nav-btn active" data-tab="dashboard" id="nav-dashboard">
+          <i data-lucide="layout-grid"></i>
+          <span>Dashboard &amp; Cheat Sheet</span>
+        </button>
+        <button class="nav-btn" data-tab="lectures" id="nav-lectures">
+          <i data-lucide="book-open"></i>
+          <span>Topic-wise Notes</span>
+        </button>
+        <button class="nav-btn" data-tab="wizard" id="nav-wizard">
+          <i data-lucide="git-fork"></i>
+          <span>ML Decision Wizard</span>
+        </button>
+        <button class="nav-btn" id="theme-toggle-btn">
+          <span id="theme-icon-container" style="display:flex;align-items:center;justify-content:center;"><i data-lucide="moon" id="theme-icon"></i></span>
+          <span id="theme-text">Dark Mode</span>
+        </button>
+        <button class="nav-btn" id="reading-mode-btn" title="Reading mode — paper texture + serif for long notes ( R )">
+          <span style="display:flex;align-items:center;justify-content:center;"><i data-lucide="book-open-text"></i></span>
+          <span id="reading-mode-text">Reading Mode</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="info-card">
+          <i data-lucide="info"></i>
+          <p>Click any technique to see code, intuition, local frames, and rich notes.</p>
+        </div>
+        <div class="lecture-progress">
+          <div class="progress-label">
+            <i data-lucide="play-circle"></i>
+            <span>134 lectures covered</span>
+          </div>
+          <div class="lecture-dots" id="lecture-dots">
+            <!-- populated by JS -->
+          </div>
+        </div>
+        <div class="credits">
+          <a href="https://github.com/goyashek" target="_blank" rel="noopener noreferrer" class="credits-link">
+            <i data-lucide="heart"></i>
+            <span>Made by Abhishek Goyal</span>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+      <!-- TAB: Dashboard / Cheat Sheet -->
+      <section id="dashboard-tab" class="tab-content active">
+        <header class="tab-header">
+          <div>
+            <h1>Machine Learning Technique Directory</h1>
+          <p class="subtitle">Search 137 concepts from the CampusX 100 Days of ML playlist, filter by category or lecture, and jump straight to the explanation you need.</p>
+          </div>
+        </header>
+
+        <div class="search-filter-section">
+          <div class="search-bar" id="search-bar">
+            <i data-lucide="search" class="search-icon"></i>
+            <input type="search" id="search-input" aria-label="Search ML techniques" placeholder="Search techniques, keywords (e.g. 'imbalance', 'outliers', 'scaling', 'SMOTE', 'Optuna')...">
+            <span class="search-kbd-hint"><kbd>/</kbd></span>
+            <button class="search-clear" id="search-clear" aria-label="Clear search">
+              <i data-lucide="x"></i>
+            </button>
+          </div>
+          <div class="search-result-count" id="search-result-count" aria-live="polite"></div>
+
+          <div class="filter-group">
+            <span class="filter-label">Category:</span>
+            <div class="filter-tags" id="category-filters">
+              <button class="filter-tag active" data-category="all">All</button>
+              <button class="filter-tag" data-category="foundations">Foundations</button>
+              <button class="filter-tag" data-category="data">Data &amp; EDA</button>
+              <button class="filter-tag" data-category="scaling">Feature Scaling</button>
+              <button class="filter-tag" data-category="encoding">Categorical Encoding</button>
+              <button class="filter-tag" data-category="imputation">Imputation</button>
+              <button class="filter-tag" data-category="outliers">Outliers</button>
+              <button class="filter-tag" data-category="transformers">Transformers</button>
+              <button class="filter-tag" data-category="dim-red">Dim Reduction</button>
+              <button class="filter-tag" data-category="regression">Regression</button>
+              <button class="filter-tag" data-category="classification">Classification</button>
+              <button class="filter-tag" data-category="ensembles">Ensembles</button>
+              <button class="filter-tag" data-category="clustering">Clustering</button>
+              <button class="filter-tag" data-category="advanced">Advanced (SMOTE/Optuna)</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Lecture:</span>
+            <div class="filter-tags" id="lecture-filters">
+              <!-- populated by JS -->
+            </div>
+          </div>
+        </div>
+
+        <div class="techniques-grid" id="techniques-grid">
+          <!-- Dynamically populated -->
+        </div>
+      </section>
+
+      <!-- TAB: Topic-wise Lecture Notes -->
+      <section id="lectures-tab" class="tab-content">
+        <header class="tab-header">
+          <div>
+            <h1>Topic-wise Lecture Notes</h1>
+            <p class="subtitle">Study by learning stage, then lecture. Each topic includes key ideas, video frames, formulas, code, and diagrams when available.</p>
+          </div>
+        </header>
+
+        <div class="notes-search-bar" id="notes-search-bar">
+          <i data-lucide="search" class="search-icon"></i>
+          <input type="search" id="notes-search-input" aria-label="Filter sections, lectures, and topics" placeholder="Search sections, lectures, or topics...">
+          <button class="search-clear" id="notes-search-clear" aria-label="Clear lecture filter">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+
+        <div class="focus-player-header" id="focus-player-header"></div>
+
+        <div class="notes-two-col">
+          <div class="lecture-nav-strip" id="lecture-nav-strip">
+            <!-- Lecture navigation tabs — populated by JS -->
+          </div>
+
+          <div id="lecture-notes-content">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: Decision Wizard -->
+      <section id="wizard-tab" class="tab-content">
+        <header class="tab-header">
+          <div>
+            <h1>Interactive ML Decision Wizard</h1>
+            <p class="subtitle">Struggling with what preprocessing method or model to use? Answer a few questions about your data characteristics for recommendations and common traps to avoid.</p>
+          </div>
+        </header>
+
+        <div class="wizard-container">
+          <div class="wizard-card">
+            <div class="wizard-progress">
+              <div class="progress-bar-fill" id="wizard-progress-fill" style="width: 25%;"></div>
+            </div>
+            <div class="wizard-body">
+              <div class="wizard-tip" id="wizard-tip" style="display:none;">
+                <i data-lucide="lightbulb" class="tip-icon"></i>
+                <span id="wizard-tip-text"></span>
+              </div>
+              <div class="question-container" id="question-box">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+            <div class="wizard-footer">
+              <button class="btn btn-secondary" id="wizard-back-btn" type="button" style="visibility:hidden;">
+                <i data-lucide="arrow-left"></i> Back
+              </button>
+              <button class="btn btn-primary" id="wizard-restart-btn" type="button">
+                <i data-lucide="rotate-ccw"></i> Restart
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Detail Drawer -->
+    <div class="drawer-overlay" id="drawer-overlay" aria-hidden="true"></div>
+    <div class="detail-drawer" id="detail-drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="drawer-title" tabindex="-1">
+      <button class="drawer-close" id="drawer-close-btn" aria-label="Close concept details">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="drawer-content" id="drawer-content">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Floating show-sidebar button (visible only when sidebar hidden) -->
+  <button class="sidebar-show-btn" id="sidebar-show-btn" aria-label="Show sidebar" title="Show sidebar ( [ )">
+    <i data-lucide="panel-left-open"></i>
+  </button>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top-btn" id="scroll-top-btn" aria-label="Scroll to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- Scripts — defer to avoid blocking render and fix KaTeX/Mermaid race -->
+  <script src="ml_data.js" defer></script>
+  <script src="ml_notes.js" defer></script>
+  <script src="ml_revision.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
