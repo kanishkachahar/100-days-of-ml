@@ -2594,3 +2594,111 @@ body:not(.dark-theme) .badge-advanced       { background: rgba(124, 58, 237, 0.1
     grid-template-columns: 1fr;
   }
 }
+
+/* ─── Prof Notes 4th Tab: Figures, Tables, Clickable Links & GitHub Code Highlighting ─── */
+.notes-group-card,
+.lecture-chapter-card,
+.syllabus-topic-body,
+.concept-tab-panel,
+.prof-notes-content {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-wrap: break-word;
+}
+.prof-notes-content a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+.prof-notes-content a:hover {
+  color: var(--primary-hover);
+}
+.prof-notes-content table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+.prof-notes-content th {
+  text-align: left;
+  font-weight: 700;
+}
+.note-figure {
+  margin: 18px 0;
+  text-align: center;
+}
+.note-figure-img {
+  max-width: 100%;
+  max-height: 480px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background: #ffffff;
+  padding: 6px;
+  box-shadow: var(--card-shadow);
+  cursor: zoom-in;
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+.note-figure-img:hover {
+  border-color: var(--primary);
+  transform: translateY(-1px);
+}
+.prof-notes-content pre {
+  position: relative;
+  max-width: 100%;
+  overflow-x: auto;
+  background: #f6f8fa !important;
+  border: 1px solid #e1e6ec !important;
+  border-radius: 10px !important;
+  padding: 16px 46px 16px 18px !important;
+  margin: 14px 0 !important;
+}
+.prof-notes-content pre code {
+  color: #24292f !important;
+  background: transparent !important;
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 0.85rem !important;
+  line-height: 1.6 !important;
+}
+body.dark-theme .prof-notes-content pre {
+  background: #16110d !important;
+  border-color: rgba(255, 233, 217, 0.12) !important;
+}
+body.dark-theme .prof-notes-content pre code {
+  color: #e6edf3 !important;
+}
+.py-kw  { color: #cf222e; font-weight: 500; }
+.py-str { color: #0a3069; }
+.py-com { color: #6e7781; font-style: italic; }
+.py-fn  { color: #0550ae; }
+.py-num { color: #0550ae; }
+body.dark-theme .py-kw  { color: #ff7b72; }
+body.dark-theme .py-str { color: #a5d6ff; }
+body.dark-theme .py-com { color: #8b949e; }
+body.dark-theme .py-fn  { color: #79c0ff; }
+body.dark-theme .py-num { color: #79c0ff; }
+
+.note-code-copy {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  color: var(--text-muted);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+  opacity: 0.85;
+  transition: opacity 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.note-code-copy:hover {
+  opacity: 1;
+  color: var(--primary);
+  border-color: var(--primary);
+}

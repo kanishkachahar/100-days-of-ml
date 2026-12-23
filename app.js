@@ -882,6 +882,9 @@ function renderLectureNotes() {
               <button class="concept-tab-btn active" data-tab-name="guide" onclick="switchConceptTab('${item.id}', 'guide', event)">
                 <i data-lucide="book-open"></i> Study Guide
               </button>
+              <button class="concept-tab-btn" data-tab-name="prof" onclick="switchConceptTab('${item.id}', 'prof', event)">
+                <i data-lucide="graduation-cap"></i> Prof Notes
+              </button>
               <button class="concept-tab-btn" data-tab-name="summary" onclick="switchConceptTab('${item.id}', 'summary', event)">
                 <i data-lucide="list-checks"></i> Summary & Insights
               </button>
@@ -898,6 +901,11 @@ function renderLectureNotes() {
               </div>` : `
               <p class="text-muted" style="padding: 20px 0; text-align: center;">No study guide generated yet. Check back soon!</p>
               `}
+            </div>
+
+            <!-- Tab 2: Prof Notes (Lazy-rendered on first open for fast startup) -->
+            <div class="concept-tab-panel" id="concept-panel-${item.id}-prof" data-prof-id="${item.id}">
+              <p class="text-muted" style="padding: 20px 0; text-align: center;">Loading teacher notes...</p>
             </div>
 
             <!-- Tab 2: Summary & Insights -->
@@ -1351,6 +1359,9 @@ window.renderFocusPlayerHeader = function(conceptId) {
         <button class="player-tab-btn ${activeTabName === 'guide' ? 'active' : ''}" aria-label="Study Guide" onclick="switchPlayerTab('${conceptId}', 'guide')">
           <i data-lucide="book-open"></i> <span>Study Guide</span>
         </button>
+        <button class="player-tab-btn ${activeTabName === 'prof' ? 'active' : ''}" aria-label="Prof Notes" onclick="switchPlayerTab('${conceptId}', 'prof')">
+          <i data-lucide="graduation-cap"></i> <span>Prof Notes</span>
+        </button>
         <button class="player-tab-btn ${activeTabName === 'summary' ? 'active' : ''}" aria-label="Summary and Insights" onclick="switchPlayerTab('${conceptId}', 'summary')">
           <i data-lucide="list-checks"></i> <span>Summary & Insights</span>
         </button>
@@ -1468,7 +1479,16 @@ window.switchConceptTab = function(conceptId, tabName, event) {
   const targetPanel = document.getElementById(`concept-panel-${conceptId}-${tabName}`);
   if (targetPanel) {
     targetPanel.classList.add('active');
-    if (tabName === 'guide' || tabName === 'summary') {
+    if (tabName === 'prof' && !targetPanel.dataset.profRendered) {
+      targetPanel.dataset.profRendered = '1';
+      if (typeof PROF_NOTES !== 'undefined' && PROF_NOTES[conceptId]) {
+        targetPanel.innerHTML = `<div class="full-notes-block"><div class="full-notes-content prof-notes-content markdown-body" data-prof-notes-id="${conceptId}">${renderMarkdownNotes(PROF_NOTES[conceptId])}</div></div>`;
+        enhanceProfNotesDom(targetPanel);
+      } else {
+        targetPanel.innerHTML = `<p class="text-muted" style="padding: 20px 0; text-align: center;">No teacher notes available for this topic yet.</p>`;
+      }
+    }
+    if (tabName === 'guide' || tabName === 'prof' || tabName === 'summary') {
       renderNotesDiagrams(targetPanel);
       renderNotesMath(targetPanel);
     }
@@ -1916,3 +1936,98 @@ function initKeyboardShortcuts() {
     }
   });
 }
+
+// ─── Prof Notes Helpers: GitHub Python Highlighter, Copy Buttons, External Links & Figure Lightbox ──
+const PROF_PY_KW = new Set([
+  'import','from','as','def','class','return','if','elif','else','for','in','while',
+  'with','try','except','finally','raise','pass','break','continue','lambda','yield',
+  'True','False','None','and','or','not','is','global','nonlocal','assert','del'
+]);
+
+function highlightProfPython(raw) {
+  const tokenRe = /(#[^\n]*|'''[\s\S]*?'''|\x22\x22\x22[\s\S]*?\x22\x22\x22|'(?:\\.|[^'\\\n])*'|"(?:\\.|[^"\\\n])*"|\b[A-Za-z_][A-Za-z0-9_]*\b(?=\s*\()|\b[A-Za-z_][A-Za-z0-9_]*\b|\b\d+(?:\.\d+)?\b)/g;
+  let out = '';
+  let last = 0;
+  let m;
+  while ((m = tokenRe.exec(raw)) !== null) {
+    if (m.index > last) out += escapeHtml(raw.slice(last, m.index));
+    const tok = m[0];
+    if (tok.startsWith('#')) {
+      out += `<span class="py-com">${escapeHtml(tok)}</span>`;
+    } else if (tok.startsWith("'") || tok.startsWith('"')) {
+      out += `<span class="py-str">${escapeHtml(tok)}</span>`;
+    } else if (/^\d/.test(tok)) {
+      out += `<span class="py-num">${escapeHtml(tok)}</span>`;
+    } else if (PROF_PY_KW.has(tok)) {
+      out += `<span class="py-kw">${escapeHtml(tok)}</span>`;
+    } else if (raw[tokenRe.lastIndex] === '(') {
+      out += `<span class="py-fn">${escapeHtml(tok)}</span>`;
+    } else {
+      out += escapeHtml(tok);
+    }
+    last = tokenRe.lastIndex;
+  }
+  if (last < raw.length) out += escapeHtml(raw.slice(last));
+  return out;
+}
+
+function enhanceProfNotesDom(root) {
+  const scope = root || document;
+  scope.querySelectorAll('.prof-notes-content a[href^="http"]').forEach(a => {
+    a.setAttribute('target', '_blank');
+    a.setAttribute('rel', 'noopener noreferrer');
+  });
+  scope.querySelectorAll('.prof-notes-content pre').forEach(pre => {
+    if (pre.dataset.enhanced) return;
+    pre.dataset.enhanced = '1';
+    const code = pre.querySelector('code');
+    if (!code) return;
+    const rawText = code.textContent || '';
+    if (code.classList.contains('language-python')) {
+      code.innerHTML = highlightProfPython(rawText);
+    }
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'note-code-copy';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(rawText).then(() => {
+          btn.textContent = 'Copied!';
+          setTimeout(() => { btn.textContent = 'Copy'; }, 1400);
+        }).catch(() => {});
+      }
+    });
+    pre.appendChild(btn);
+  });
+}
+
+window.zoomNoteFigure = function(imgEl) {
+  if (!imgEl) return;
+  const container = imgEl.closest('.prof-notes-content') || imgEl.closest('.full-notes-content') || document;
+  const imgs = Array.from(container.querySelectorAll('.note-figure-img'));
+  const startIdx = Math.max(0, imgs.indexOf(imgEl));
+  window.zoomImage(imgEl.getAttribute('src'));
+  if (imgs.length > 1) {
+    zoomState.items = imgs.map((el, i) => ({
+      src: el.getAttribute('src'),
+      label: el.getAttribute('alt') || `Figure ${i + 1}`,
+    }));
+    zoomState.lectureNum = null;
+    zoomState.index = startIdx;
+    const modal = document.querySelector('.img-zoom-modal');
+    const strip = modal && modal.querySelector('.img-zoom-strip');
+    if (strip) {
+      strip.innerHTML = zoomState.items
+        .map(
+          (it, idx) => `
+            <button type="button" class="img-zoom-thumb" aria-label="View figure ${idx + 1}" onclick="event.stopPropagation(); goToZoomImage(${idx})">
+              <img src="${it.src}" alt="Figure ${idx + 1}" loading="lazy">
+            </button>`
+        )
+        .join('');
+    }
+    updateZoomView();
+  }
+};
