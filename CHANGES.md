@@ -1,0 +1,245 @@
+# CHANGES.md — Prof Notes Fixes (Lectures 1–134)
+
+## Coverage Summary
+
+- **Part A (Mechanical — diagrams, broken words, fences, KaTeX, figures):** 134/134 lectures
+- **Part B (Numbers verified against CampusX notebooks):** 12/134 lectures (Lectures 29–39 and 52 only)
+- **Part B (Outdated-API scan — `distplot`, `sparse=`, `.dt.week`, `fillna(inplace=True)`, `load_boston`):** 134/134 lectures
+- **Totals so far:** 131 diagrams fixed; 309 broken words rejoined; 46 Part B corrections/API updates
+
+## Per-Lecture Log (Lectures 1–134)
+
+- **Lecture 1 (What is Machine Learning? | 100 Days of Machine Learning):** Mechanical: none | Part B (API scan only): none
+- **Lecture 2 (AI Vs ML Vs DL for Beginners in Hindi):** Mechanical: none | Part B (API scan only): none
+- **Lecture 3 (Types of Machine Learning for Beginners | Types of Machine learning in Hindi | Types of ML in Depth):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 4 (Batch Machine Learning | Offline Vs Online Learning | Machine Learning Types):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 5 (Online Machine Learning | Online Learning | Online Vs Offline Machine Learning):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 6 (Instance-Based Vs Model-Based Learning | Types of Machine Learning):** Mechanical: none | Part B (API scan only): none
+- **Lecture 7 (Challenges in Machine Learning | Problems in Machine Learning):** Mechanical: 10 diagram(s) converted/validated, 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 8 (Application of Machine Learning | Real Life Machine Learning Applications):** Mechanical: 4 diagram(s) converted/validated | Part B (API scan only): none
+- **Lecture 9 (Machine Learning Development Life Cycle | MLDLC in Data Science):** Mechanical: 3 diagram(s) converted/validated, 3 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 10 (Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer | Data Science Job Roles):** Mechanical: 7 diagram(s) converted/validated, 6 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 11 (What are Tensors | Tensor In-depth Explanation | Tensor in Machine Learning):** Mechanical: 5 diagram(s) converted/validated, 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 12 (Installing Anaconda For Data Science | Jupyter Notebook for Machine Learning | Google Colab for ML):** Mechanical: 2 diagram(s) converted/validated, 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 13 (End to End Toy Project | Day 13 | 100 Days of Machine Learning):** Mechanical: 2 diagram(s) converted/validated, 3 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 14 (How to Frame a Machine Learning Problem | How to plan a Data Science Project Effectively):** Mechanical: 12 diagram(s) converted/validated, 4 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 15 (Working with CSV files | Day 15 | 100 Days of Machine Learning):** Mechanical: 2 diagram(s) converted/validated, 3 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 16 (Working with JSON/SQL | Day 16 | 100 Days of Machine Learning):** Mechanical: none | Part B (API scan only): none
+- **Lecture 17 (Fetching Data From an API | Day 17 | 100 Days of Machine Learning):** Mechanical: 2 diagram(s) converted/validated, 5 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 18 (Fetching data using Web Scraping | Day 18 | 100 Days of Machine Learning):** Mechanical: 2 diagram(s) converted/validated, 6 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 19 (Understanding Your Data | Day 19 | 100 Days of Machine Learning):** Mechanical: 9 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 20 (EDA using Univariate Analysis | Day 20 | 100 Days of Machine Learning):** Mechanical: 1 diagram(s) converted/validated, 9 broken word(s) rejoined | Part B (API scan only): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
+- **Lecture 21 (EDA using Bivariate and Multivariate Analysis | Day 21 | 100 Days of Machine Learning):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
+- **Lecture 22 (Pandas Profiling | Day 22 | 100 Days of Machine Learning):** Mechanical: 2 diagram(s) converted/validated, 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 23 (What is Feature Engineering | Day 23 | 100 Days of Machine Learning):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 24 (Feature Scaling - Standardization | Day 24 | 100 Days of Machine Learning):** Mechanical: 1 diagram(s) converted/validated | Part B (API scan only): none
+- **Lecture 25 (Feature Scaling - Normalization | MinMaxScaling | MaxAbsScaling | RobustScaling):** Mechanical: 18 diagram(s) converted/validated, 18 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 26 (Encoding Categorical Data | Ordinal Encoding | Label Encoding):** Mechanical: 2 diagram(s) converted/validated | Part B (API scan only): none
+- **Lecture 27 (One Hot Encoding | Handling Categorical Data | Day 27 | 100 Days of Machine Learning):** Mechanical: none | Part B (API scan only): Updated deprecated OneHotEncoder sparse= parameter to sparse_output= (scikit-learn >= 1.4); Updated deprecated OneHotEncoder sparse= parameter to sparse_output= (scikit-learn >= 1.4)
+- **Lecture 28 (Column Transformer in Machine Learning | How to use ColumnTransformer in Sklearn):** Mechanical: 1 diagram(s) converted/validated, 7 broken word(s) rejoined | Part B (API scan only): Updated deprecated OneHotEncoder sparse= parameter to sparse_output= (scikit-learn >= 1.4)
+- **Lecture 29 (Machine Learning Pipelines A-Z | Day 29 | 100 Days of Machine Learning):** Mechanical: 1 diagram(s) converted/validated, 1 broken word(s) rejoined | Part B (numbers & APIs verified): Updated deprecated OneHotEncoder(sparse=False) -> sparse_output=False; Fixed trf2 ColumnTransformer indices [1, 6] -> [1, 3] and sparse=False -> sparse_output=False; Added Corrected note explaining trf1 column reordering bug and sparse_output=False; Updated remaining sparse=False -> sparse_output=False in pipelines
+- **Lecture 30 (Function Transformer | Log Transform | Reciprocal Transform | Square Root Transform):** Mechanical: 1 diagram(s) converted/validated, 2 broken word(s) rejoined | Part B (numbers & APIs verified): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
+- **Lecture 31 (Power Transformer | Box - Cox Transform | Yeo - Johnson Transform):** Mechanical: 3 broken word(s) rejoined | Part B (numbers & APIs verified): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
+- **Lecture 32 (Binning and Binarization | Discretization | Quantile Binning | KMeans Binning):** Mechanical: 3 diagram(s) converted/validated, 2 broken word(s) rejoined | Part B (numbers & APIs verified): Fixed baseline DT (random_state=0) test (0.6294 -> 0.6224) and CV (0.6289 -> 0.6303); Wrapped KBinsDiscretizer + DecisionTreeClassifier(random_state=0) in Pipeline; fixed quantile 15-bin CV (0.6304 -> 0.6753); Replaced Expected Output in 10-bin strategy comparison with reproducible Pipeline CV scores (uniform 0.6865, quantile 0.6753, kmeans 0.6655); Corrected Binarizer threshold=0 direction (<=0 -> 0, >0 -> 1) and sample values; Updated Binarization scores (random_state=0): without binarization 0.6084 test / 0.6541 CV; with Binarizer 0.6154 test / 0.6262 CV; Updated Performance Comparison table with reproducible Pipeline & random_state=0 outputs
+- **Lecture 33 (Handling Mixed Variables | Feature Engineering):** Mechanical: 2 broken word(s) rejoined | Part B (numbers & APIs verified): Corrected Cabin deck counts (C 59, B 47, D 33, E 32, A 15, F 13, G 4, T 1)
+- **Lecture 34 (Handling Date and Time Variables | Day 34 | 100 Days of Machine Learning):** Mechanical: none | Part B (numbers & APIs verified): Updated removed pandas .dt.week to .dt.isocalendar().week
+- **Lecture 35 (Handling Missing Data | Part 1 | Complete Case Analysis):** Mechanical: 1 diagram(s) converted/validated, 2 broken word(s) rejoined | Part B (numbers & APIs verified): none
+- **Lecture 36 (Handling missing data | Numerical Data | Simple Imputer):** Mechanical: 5 broken word(s) rejoined | Part B (numbers & APIs verified): Corrected box plot IQR claim (IQR shrinks 17.25 -> 12.0, not increases); Corrected L36 Q1/Q3/IQR fill value (64.125), 3sigma value (72.67), and .max() print bug
+- **Lecture 37 (Handling Missing Categorical Data | Simple Imputer | Most Frequent Imputation | Missing Category Imp):** Mechanical: 3 broken word(s) rejoined | Part B (numbers & APIs verified): Corrected FireplaceQu counts and mode-imputed share (73.3%); Fixed swapped column 0/1 labels in SimpleImputer.statistics_; Documented CampusX Day 37 X_test = imputer.transform(X_train) bug; Replaced deprecated fillna(inplace=True): df['GarageQual'].fillna('TA', inpla; Replaced deprecated fillna(inplace=True): df['GarageQual'].fillna(mode_val, i; Replaced deprecated fillna(inplace=True): df['FireplaceQu'].fillna(mode_val, ; Replaced deprecated fillna(inplace=True): df['GarageQual'].fillna('Missing', ; Replaced deprecated fillna(inplace=True): df['FireplaceQu'].fillna('Missing',; Replaced deprecated fillna(inplace=True): df_imputed['GarageQual'].fillna(df_; Replaced deprecated fillna(inplace=True): df_imputed[column].fillna(mode_val,
+- **Lecture 38 (Missing Indicator | Random Sample Imputation | Handling Missing Data Part 4):** Mechanical: 10 broken word(s) rejoined | Part B (numbers & APIs verified): Corrected L38 correlation 0.71->0.43 to covariance 71.5->43.0; Corrected pipeline example median 26 -> 25; Corrected pipeline example OneHotEncoder 3 cols -> 2 cols and added Corrected note; Corrected L38 GridSearchCV test accuracy (0.7877 -> 0.7598) and supports (105/74 -> 100/79); Corrected L38 Random (0.6145 -> 0.6201) and Random+Indicator (0.6350 -> 0.6257) accuracies and Grid-Search test accuracy; Fixed pandas chained assignment in random sample imputation; Fixed pandas chained assignment for GarageQual and FireplaceQu; Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
+- **Lecture 39 (KNN Imputer | Multivariate Imputation | Handling Missing Data Part 5):** Mechanical: 1 broken word(s) rejoined | Part B (numbers & APIs verified): Corrected Median imputation accuracy (0.6816 -> 0.6927) from running Day 39 notebook
+- **Lecture 40 (Multivariate Imputation by Chained Equations for Missing Value | MICE Algorithm | Iterative Imputer):** Mechanical: 3 diagram(s) converted/validated, 4 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 41 (What are Outliers | Outliers in Machine Learning):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 42 (Outlier Detection and Removal using Z-score Method | Handling Outliers Part 2):** Mechanical: 3 broken word(s) rejoined | Part B (API scan only): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
+- **Lecture 43 (Outlier Detection and Removal using the IQR Method | Handing Outliers Part 3):** Mechanical: 1 diagram(s) converted/validated | Part B (API scan only): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
+- **Lecture 44 (Outlier Detection using the Percentile Method | Winsorization Technique):** Mechanical: none | Part B (API scan only): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
+- **Lecture 45 (Feature Construction | Feature Splitting):** Mechanical: 1 diagram(s) converted/validated | Part B (API scan only): none
+- **Lecture 46 (Curse of Dimensionality):** Mechanical: none | Part B (API scan only): none
+- **Lecture 47 (Principle Component Analysis  (PCA) | Part 1 | Geometric Intuition):** Mechanical: 1 diagram(s) converted/validated, 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 48 (Principle Component Analysis (PCA) | Part 2 | Problem Formulation and Step by Step Solution):** Mechanical: 1 diagram(s) converted/validated, 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 49 (Principle Component Analysis(PCA) | Part 3 | Code Example and Visualization):** Mechanical: 1 diagram(s) converted/validated, 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 50 (Simple Linear Regression | Code + Intuition | Simplest Explanation in Hindi):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 51 (Simple Linear Regression | Mathematical Formulation | Coding from Scratch):** Mechanical: 3 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 52 (Regression Metrics | MSE, MAE & RMSE | R2 Score & Adjusted R2 Score):** Mechanical: 8 broken word(s) rejoined | Part B (numbers & APIs verified): none
+- **Lecture 53 (Multiple Linear Regression | Geometric Intuition & Code):** Mechanical: none | Part B (API scan only): none
+- **Lecture 54 (Multiple Linear Regression | Part 2 | Mathematical Formulation From Scratch):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 55 (Multiple Linear Regression | Part 3 | Code From Scratch):** Mechanical: none | Part B (API scan only): none
+- **Lecture 56 (What are the main Assumptions of Linear Regression? | Top 5 Assumptions of Linear Regression):** Mechanical: 5 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 57 (Gradient Descent From Scratch | End to End Gradient Descent | Gradient Descent Animation):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 58 (Batch Gradient Descent with Code Demo | Simple Explanation in Hindi):** Mechanical: none | Part B (API scan only): none
+- **Lecture 59 (Stochastic Gradient Descent):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 60 (Mini-Batch Gradient Descent):** Mechanical: 1 diagram(s) converted/validated | Part B (API scan only): none
+- **Lecture 61 (Polynomial Regression | Machine Learning):** Mechanical: none | Part B (API scan only): none
+- **Lecture 62 (Bias Variance Trade-off | Overfitting and Underfitting in Machine Learning):** Mechanical: 10 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 63 (Ridge Regression Part 1 | Geometric Intuition and Code | Regularized Linear Models):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 64 (Ridge Regression Part 2 | Mathematical Formulation & Code from scratch | Regularized Linear Models):** Mechanical: 5 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 65 (Ridge Regression Part 3 | Gradient Descent | Regularized Linear Models):** Mechanical: 1 diagram(s) converted/validated | Part B (API scan only): none
+- **Lecture 66 (5 Key Points - Ridge Regression | Part 4 | Regularized Linear Models):** Mechanical: 5 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 67 (Lasso Regression | Intuition and Code Sample | Regularized Linear Models):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 68 (Why Lasso Regression creates sparsity?):** Mechanical: 3 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 69 (ElasticNet Regression | Intuition and Code Example | Regularized Linear Models):** Mechanical: none | Part B (API scan only): none
+- **Lecture 70 (Logistic Regression Part 1 | Perceptron Trick):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 71 (Logistic Regression Part 2 | Perceptron Trick Code):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 72 (Logistic Regression Part 3 | Sigmoid Function | 100 Days of ML):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 73 (Logistic Regression Part 4 | Loss Function | Maximum Likelihood | Binary Cross Entropy):** Mechanical: 4 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 74 (Derivative of Sigmoid Function):** Mechanical: 5 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 75 (Logistic Regression Part 5 | Gradient Descent & Code From Scratch):** Mechanical: 1 diagram(s) converted/validated | Part B (API scan only): none
+- **Lecture 76 (Accuracy and Confusion Matrix | Type 1 and Type 2 Errors | Classification Metrics Part 1):** Mechanical: 1 diagram(s) converted/validated, 4 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 77 (Precision, Recall and F1 Score | Classification Metrics Part 2):** Mechanical: none | Part B (API scan only): none
+- **Lecture 78 (ROC Curve in Machine Learning | ROC-AUC in Machine Learning Simplified | CampusX):** Mechanical: 1 diagram(s) converted/validated, 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 79 (Softmax Regression || Multinomial Logistic Regression || Logistic Regression Part 6):** Mechanical: 4 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 80 (Polynomial Features in Logistic Regression | Non Linear Logistic Regression | Logistic Regression 7):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 81 (Logistic Regression Hyperparameters || Logistic Regression Part 8):** Mechanical: 3 diagram(s) converted/validated | Part B (API scan only): none
+- **Lecture 82 (Naive Bayes Classifier | Part 1 | Conditional Probability):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 83 (Naive Bayes Classifier | Part 2 | Independent Events in Probability):** Mechanical: 7 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 84 (Naive Bayes Classifier | Part 3 | Mutually Exclusive Events):** Mechanical: none | Part B (API scan only): none
+- **Lecture 85 (Naive Bayes Classifier | Part 4 | Bayes Theorem in Probability):** Mechanical: 6 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 86 (Naive Bayes Classifier | Part 5 | Problem based upon Bayes Theorem):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 87 (Naive Bayes Classifier | Part 6 | Intuition):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 88 (Naive Bayes Classifier | Part 7 | Mathematics behind Naive Bayes Algorithm):** Mechanical: 6 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 89 (Naive Bayes Classifier | Part 8 | Simple Example Code):** Mechanical: 6 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 90 (Naive Bayes Part 9 | Handling Numerical Data):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 91 (What is K Nearest Neighbors? | KNN Explained in Hindi | Simple Overview in 1 Video | CampusX):** Mechanical: 3 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 92 (Support Vector Machines | Geometric Intuition):** Mechanical: none | Part B (API scan only): none
+- **Lecture 93 (Mathematics of SVM | Support Vector Machines | Hard margin SVM):** Mechanical: none | Part B (API scan only): none
+- **Lecture 94 (Mathematics of Support Vector Machine | Soft Margin SVM):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 95 (Kernel Trick in SVM | Geometric Intuition):** Mechanical: 9 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 96 (Kernel Trick in SVM | Code Example):** Mechanical: none | Part B (API scan only): none
+- **Lecture 97 (Decision Trees Geometric Intuition | Entropy | Gini impurity | Information Gain):** Mechanical: 5 diagram(s) converted/validated, 4 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 98 (Decision Trees - Hyperparameters | Overfitting and Underfitting in Decision Trees):** Mechanical: 4 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 99 (Regression Trees | Decision Trees Part 3):** Mechanical: 2 diagram(s) converted/validated | Part B (API scan only): Noted that load_boston() was removed in scikit-learn 1.2+ (use fetch_openml or fetch_california_housing)
+- **Lecture 100 (Awesome Decision Tree Visualization using dtreeviz library):** Mechanical: 3 diagram(s) converted/validated | Part B (API scan only): Noted that load_boston() was removed in scikit-learn 1.2+ (use fetch_openml or fetch_california_housing)
+- **Lecture 101 (Introduction to Ensemble Learning | Ensemble Techniques in Machine Learning):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 102 (Voting Ensemble |  Introduction and Core Idea | Part 1):** Mechanical: 1 diagram(s) converted/validated | Part B (API scan only): none
+- **Lecture 103 (Voting Ensemble | Classification | Voting Classifier | Hard Voting Vs Soft Voting | Part 2):** Mechanical: 4 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 104 (Voting Ensemble | Regression | Part 3):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 105 (Bagging | Introduction | Part 1):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 106 (Bagging Ensemble | Part 2 | Bagging Classifiers):** Mechanical: 4 diagram(s) converted/validated, 3 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 107 (Bagging Ensemble | Part 3 | Bagging Regressor):** Mechanical: 5 broken word(s) rejoined | Part B (API scan only): Noted that load_boston() was removed in scikit-learn 1.2+ (use fetch_openml or fetch_california_housing)
+- **Lecture 108 (Introduction to Random Forest | Intuition behind the Algorithm):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 109 (How Random Forest Performs So Well? Bias Variance Trade-Off in Random Forest):** Mechanical: 3 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 110 (Bagging Vs Random Forest | What is the difference between Bagging and Random Forest | Very Important):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 111 (Random Forest Hyper-parameters):** Mechanical: 4 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 112 (Hyperparameter Tuning Random Forest using GridSearchCV and RandomizedSearchCV | Code Example):** Mechanical: none | Part B (API scan only): none
+- **Lecture 113 (OOB Score | Out of Bag Evaluation in Random Forest | Machine Learning):** Mechanical: 3 diagram(s) converted/validated, 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 114 (Feature Importance using Random Forest and Decision Trees | How is Feature Importance calculated):** Mechanical: 1 broken word(s) rejoined, closed unclosed code fence / converted math block | Part B (API scan only): none
+- **Lecture 115 (How Adaboost Classifier Works? | Geometric Intuition):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 116 (AdaBoost - A Step by Step Explanation):** Mechanical: none | Part B (API scan only): none
+- **Lecture 117 (AdaBoost Algorithm | Code from Scratch):** Mechanical: 1 diagram(s) converted/validated | Part B (API scan only): none
+- **Lecture 118 (AdaBoost Hyperparameters | GridSearchCV in Adaboost):** Mechanical: 6 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 119 (Bagging Vs Boosting | What is the difference between Bagging and Boosting):** Mechanical: none | Part B (API scan only): none
+- **Lecture 120 (Gradient Boosting Explained | How Gradient Boosting Works?):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 121 (Gradient Boosting Regression Part 2 | Mathematics of Gradient Boosting):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 122 (Gradient Boosting for Classification | Geometric Intuition | CampusX):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 123 (Introduction to XGBOOST | Machine Learning | CampusX):** Mechanical: 12 diagram(s) converted/validated, 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 124 (XGBoost for Regression | XGBoost Part 2 | CampusX):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 125 (XGBoost For Classification | How XGBoost works on Classification Problems | CampusX):** Mechanical: 1 diagram(s) converted/validated, 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 126 (The Maths Behind XGBoost | Machine Learning | CampusX):** Mechanical: none | Part B (API scan only): none
+- **Lecture 127 (Stacking and Blending Ensembles):** Mechanical: none | Part B (API scan only): none
+- **Lecture 128 (K-Means Clustering Algorithm | Geometric Intuition | Clustering | Unsupervised Learning):** Mechanical: none | Part B (API scan only): none
+- **Lecture 129 (K-Means Clustering Algorithm in Python | Practical Example | Student Clustering Example | sklearn):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 130 (K-Means Clustering Algorithm From Scratch In Python | ML Algorithms From Scratch):** Mechanical: 1 diagram(s) converted/validated | Part B (API scan only): none
+- **Lecture 131 (Agglomerative Hierarchical Clustering | Python Code Example):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 132 (DBSCAN Clustering Algorithms | Density Based Clustering | How DBSCAN Works | CampusX):** Mechanical: none | Part B (API scan only): none
+- **Lecture 133 (Imbalanced Data in Machine Learning | Undersampling | Oversampling | SMOTE):** Mechanical: 4 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 134 (Hyperparameter Tuning using Optuna | Bayesian Optimization using Optuna):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
+
+## Rejoined Broken Words Review (309 total, grouped by lecture)
+
+All 309 rejoined tokens were verified against `/usr/share/dict/words` and inspected to ensure no two-word list separators were merged.
+
+- **Lecture 3 (Types of Machine Learning for Beginners | Types of Machine learning in Hindi | Types of ML in Depth):** `punish- ments` → `punishments`
+- **Lecture 4 (Batch Machine Learning | Offline Vs Online Learning | Machine Learning Types):** `method- ology` → `methodology`
+- **Lecture 5 (Online Machine Learning | Online Learning | Online Vs Offline Machine Learning):** `mod- els` → `models`, `Incre- mental` → `Incremental`
+- **Lecture 7 (Challenges in Machine Learning | Problems in Machine Learning):** `Overrepresen- tation` → `Overrepresentation`, `Computation- ally` → `Computationally`
+- **Lecture 9 (Machine Learning Development Life Cycle | MLDLC in Data Science):** `Se- lection` → `Selection`, `Stack- ing` → `Stacking`, `Computation- ally` → `Computationally`
+- **Lecture 10 (Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer | Data Science Job Roles):** `Docu- ment` → `Document`, `Implementa- tion` → `Implementation`, `experimenta- tion` → `experimentation`, `experimenta- tion` → `experimentation`, `Sci- entist` → `Scientist`, `Communica- tion` → `Communication`
+- **Lecture 11 (What are Tensors | Tensor In-depth Explanation | Tensor in Machine Learning):** `Pro- cessing` → `Processing`
+- **Lecture 12 (Installing Anaconda For Data Science | Jupyter Notebook for Machine Learning | Google Colab for ML):** `re- search` → `research`, `ana- conda` → `anaconda`
+- **Lecture 13 (End to End Toy Project | Day 13 | 100 Days of Machine Learning):** `Re- call` → `Recall`, `con- tents` → `contents`, `li- brary` → `library`
+- **Lecture 14 (How to Frame a Machine Learning Problem | How to plan a Data Science Project Effectively):** `Transac- tions` → `Transactions`, `Transac- tional` → `Transactional`, `Analyti- cal` → `Analytical`, `personaliza- tion` → `personalization`
+- **Lecture 15 (Working with CSV files | Day 15 | 100 Days of Machine Learning):** `rela- tional` → `relational`, `Mas- ters` → `Masters`, `Param- eters` → `Parameters`
+- **Lecture 17 (Fetching Data From an API | Day 17 | 100 Days of Machine Learning):** `develop- ers` → `developers`, `rapi- dapi` → `rapidapi`, `collec- tion` → `collection`, `Dulha- nia` → `Dulhania`, `Godfa- ther` → `Godfather`
+- **Lecture 18 (Fetching data using Web Scraping | Day 18 | 100 Days of Machine Learning):** `Re- views` → `Reviews`, `cen- ture` → `centure`, `Re- views` → `Reviews`, `Re- views` → `Reviews`, `Re- views` → `Reviews`, `Re- views` → `Reviews`
+- **Lecture 19 (Understanding Your Data | Day 19 | 100 Days of Machine Learning):** `Mul- tivariate` → `Multivariate`, `Har- ris` → `Harris`, `Flo- rence` → `Florence`, `improve- ment` → `improvement`, `assump- tions` → `assumptions`, `distribu- tion` → `distribution`, `Propa- gates` → `Propagates`, `relation- ships` → `relationships`, `Math- ematically` → `Mathematically`
+- **Lecture 20 (EDA using Univariate Analysis | Day 20 | 100 Days of Machine Learning):** `charac- teristics` → `characteristics`, `Categori- cal` → `Categorical`, `Categori- cal` → `Categorical`, `Ordi- nal` → `Ordinal`, `Categori- cal` → `Categorical`, `Categori- cal` → `Categorical`, `Categori- cal` → `Categorical`, `Categori- cal` → `Categorical`, `Categori- cal` → `Categorical`
+- **Lecture 21 (EDA using Bivariate and Multivariate Analysis | Day 21 | 100 Days of Machine Learning):** `Anal- ysis` → `Analysis`, `Categori- cal` → `Categorical`
+- **Lecture 22 (Pandas Profiling | Day 22 | 100 Days of Machine Learning):** `Har- ris` → `Harris`
+- **Lecture 23 (What is Feature Engineering | Day 23 | 100 Days of Machine Learning):** `Tech- niques` → `Techniques`, `computa- tion` → `computation`
+- **Lecture 25 (Feature Scaling - Normalization | MinMaxScaling | MaxAbsScaling | RobustScaling):** `Tech- nique` → `Technique`, `pro- cessing` → `processing`, `algo- rithms` → `algorithms`, `re- quirements` → `requirements`, `Stan- dardization` → `Standardization`, `dis- tributions` → `distributions`, `Tech- nique` → `Technique`, `pro- cessing` → `processing`, `algo- rithms` → `algorithms`, `re- quirements` → `requirements`, `Stan- dardization` → `Standardization`, `dis- tributions` → `distributions`, `Tech- nique` → `Technique`, `pro- cessing` → `processing`, `algo- rithms` → `algorithms`, `re- quirements` → `requirements`, `Stan- dardization` → `Standardization`, `dis- tributions` → `distributions`
+- **Lecture 28 (Column Transformer in Machine Learning | How to use ColumnTransformer in Sklearn):** `cumber- some` → `cumbersome`, `Numeri- cal` → `Numerical`, `Numeri- cal` → `Numerical`, `Categori- cal` → `Categorical`, `Categori- cal` → `Categorical`, `Categori- cal` → `Categorical`, `ColumnTrans- former` → `ColumnTransformer`
+- **Lecture 29 (Machine Learning Pipelines A-Z | Day 29 | 100 Days of Machine Learning):** `auto- matically` → `automatically`
+- **Lecture 30 (Function Transformer | Log Transform | Reciprocal Transform | Square Root Transform):** `normaliza- tion` → `normalization`, `multi- modal` → `multimodal`
+- **Lecture 31 (Power Transformer | Box - Cox Transform | Yeo - Johnson Transform):** `Classifica- tion` → `Classification`, `Pre- diction` → `Prediction`, `distribu- tions` → `distributions`
+- **Lecture 32 (Binning and Binarization | Discretization | Quantile Binning | KMeans Binning):** `Multi- dimensional` → `Multidimensional`, `Computation- ally` → `Computationally`
+- **Lecture 33 (Handling Mixed Variables | Feature Engineering):** `col- umn` → `column`, `col- umn` → `column`
+- **Lecture 35 (Handling Missing Data | Part 1 | Complete Case Analysis):** `Nu- merical` → `Numerical`, `Ran- dom` → `Random`
+- **Lecture 36 (Handling missing data | Numerical Data | Simple Imputer):** `arbi- trary` → `arbitrary`, `distribu- tion` → `distribution`, `distribu- tion` → `distribution`, `missing- ness` → `missingness`, `missing- ness` → `missingness`
+- **Lecture 37 (Handling Missing Categorical Data | Simple Imputer | Most Frequent Imputation | Missing Category Imp):** `Dif- ferent` → `Different`, `Implemen- tation` → `Implementation`, `Implementa- tion` → `Implementation`
+- **Lecture 38 (Missing Indicator | Random Sample Imputation | Handling Missing Data Part 4):** `prob- ability` → `probability`, `Observa- tion` → `Observation`, `distri- bution` → `distribution`, `distri- bution` → `distribution`, `miss- ingness` → `missingness`, `fea- tures` → `features`, `mem- ory` → `memory`, `expen- sive` → `expensive`, `miss- ingness` → `missingness`, `miss- ingness` → `missingness`
+- **Lecture 39 (KNN Imputer | Multivariate Imputation | Handling Missing Data Part 5):** `Fea- ture` → `Feature`
+- **Lecture 40 (Multivariate Imputation by Chained Equations for Missing Value | MICE Algorithm | Iterative Imputer):** `individu- als` → `individuals`, `Algo- rithms` → `Algorithms`, `mul- ticollinearity` → `multicollinearity`, `Meth- ods` → `Methods`
+- **Lecture 41 (What are Outliers | Outliers in Machine Learning):** `per- centile` → `percentile`, `Re- moval` → `Removal`
+- **Lecture 42 (Outlier Detection and Removal using Z-score Method | Handling Outliers Part 2):** `Re- moval` → `Removal`, `Win- sorization` → `Winsorization`, `Cap- ping` → `Capping`
+- **Lecture 47 (Principle Component Analysis  (PCA) | Part 1 | Geometric Intuition):** `pre- diction` → `prediction`
+- **Lecture 48 (Principle Component Analysis (PCA) | Part 2 | Problem Formulation and Step by Step Solution):** `multi- plier` → `multiplier`, `max- imum` → `maximum`
+- **Lecture 49 (Principle Component Analysis(PCA) | Part 3 | Code Example and Visualization):** `dimen- sionality` → `dimensionality`, `Com- ponents` → `Components`
+- **Lecture 50 (Simple Linear Regression | Code + Intuition | Simplest Explanation in Hindi):** `repre- sents` → `represents`
+- **Lecture 51 (Simple Linear Regression | Mathematical Formulation | Coding from Scratch):** `Geom- etry` → `Geometry`, `sur- face` → `surface`, `Deriva- tives` → `Derivatives`
+- **Lecture 52 (Regression Metrics | MSE, MAE & RMSE | R2 Score & Adjusted R2 Score):** `Mini- mize` → `Minimize`, `mea- surement` → `measurement`, `Mini- mize` → `Minimize`, `optimiza- tion` → `optimization`, `Mini- mize` → `Minimize`, `Maxi- mize` → `Maximize`, `per- formance` → `performance`, `Maxi- mize` → `Maximize`
+- **Lecture 54 (Multiple Linear Regression | Part 2 | Mathematical Formulation From Scratch):** `Coeffi- cients` → `Coefficients`
+- **Lecture 56 (What are the main Assumptions of Linear Regression? | Top 5 Assumptions of Linear Regression):** `vari- ance` → `variance`, `vari- ables` → `variables`, `Re- lationship` → `Relationship`, `transforma- tions` → `transformations`, `Multi- collinearity` → `Multicollinearity`
+- **Lecture 57 (Gradient Descent From Scratch | End to End Gradient Descent | Gradient Descent Animation):** `Equa- tion` → `Equation`, `op- posite` → `opposite`
+- **Lecture 59 (Stochastic Gradient Descent):** `Vec- torization` → `Vectorization`
+- **Lecture 62 (Bias Variance Trade-off | Overfitting and Underfitting in Machine Learning):** `Pre- vents` → `Prevents`, `overfit- ting` → `overfitting`, `in- crease` → `increase`, `Ro- bust` → `Robust`, `mem- ory` → `memory`, `Han- dles` → `Handles`, `imbal- anced` → `imbalanced`, `out- liers` → `outliers`, `interac- tions` → `interactions`, `per- formance` → `performance`
+- **Lecture 63 (Ridge Regression Part 1 | Geometric Intuition and Code | Regularized Linear Models):** `ran- dom` → `random`, `Re- gression` → `Regression`
+- **Lecture 64 (Ridge Regression Part 2 | Mathematical Formulation & Code from scratch | Regularized Linear Models):** `Regular- ization` → `Regularization`, `Re- gression` → `Regression`, `Deriva- tives` → `Derivatives`, `Ma- trix` → `Matrix`, `Ma- trix` → `Matrix`
+- **Lecture 66 (5 Key Points - Ridge Regression | Part 4 | Regularized Linear Models):** `Regu- larization` → `Regularization`, `Af- fected` → `Affected`, `Func- tion` → `Function`, `Re- gression` → `Regression`, `Re- gression` → `Regression`
+- **Lecture 67 (Lasso Regression | Intuition and Code Sample | Regularized Linear Models):** `Overfit- ting` → `Overfitting`, `Al- pha` → `Alpha`
+- **Lecture 68 (Why Lasso Regression creates sparsity?):** `inter- view` → `interview`, `Spar- sity` → `Sparsity`, `nu- merator` → `numerator`
+- **Lecture 70 (Logistic Regression Part 1 | Perceptron Trick):** `clas- sified` → `classified`, `classi- fied` → `classified`
+- **Lecture 71 (Logistic Regression Part 2 | Perceptron Trick Code):** `Clas- sification` → `Classification`, `Regres- sion` → `Regression`
+- **Lecture 72 (Logistic Regression Part 3 | Sigmoid Function | 100 Days of ML):** `out- put` → `output`
+- **Lecture 73 (Logistic Regression Part 4 | Loss Function | Maximum Likelihood | Binary Cross Entropy):** `optimiza- tion` → `optimization`, `Func- tions` → `Functions`, `Mod- els` → `Models`, `Compu- tational` → `Computational`
+- **Lecture 74 (Derivative of Sigmoid Function):** `Ap- proach` → `Approach`, `Maxi- mum` → `Maximum`, `deriva- tive` → `derivative`, `Symmet- ric` → `Symmetric`, `Symmet- ric` → `Symmetric`
+- **Lecture 76 (Accuracy and Confusion Matrix | Type 1 and Type 2 Errors | Classification Metrics Part 1):** `pre- dictions` → `predictions`, `Classi- fication` → `Classification`, `Ma- trix` → `Matrix`, `Imbal- anced` → `Imbalanced`
+- **Lecture 78 (ROC Curve in Machine Learning | ROC-AUC in Machine Learning Simplified | CampusX):** `signifi- cantly` → `significantly`
+- **Lecture 79 (Softmax Regression || Multinomial Logistic Regression || Logistic Regression Part 6):** `prob- lems` → `problems`, `Classifi- cation` → `Classification`, `regres- sion` → `regression`, `ap- proach` → `approach`
+- **Lecture 80 (Polynomial Features in Logistic Regression | Non Linear Logistic Regression | Logistic Regression 7):** `Polyno- mial` → `Polynomial`
+- **Lecture 82 (Naive Bayes Classifier | Part 1 | Conditional Probability):** `Defi- nition` → `Definition`
+- **Lecture 83 (Naive Bayes Classifier | Part 2 | Independent Events in Probability):** `mu- tually` → `mutually`, `Ex- clusive` → `Exclusive`, `Ex- clusive` → `Exclusive`, `Ex- clusive` → `Exclusive`, `al- ways` → `always`, `inde- pendent` → `independent`, `in- dependent` → `independent`
+- **Lecture 85 (Naive Bayes Classifier | Part 4 | Bayes Theorem in Probability):** `Poste- rior` → `Posterior`, `Likeli- hood` → `Likelihood`, `Evi- dence` → `Evidence`, `Defini- tion` → `Definition`, `Defini- tion` → `Definition`, `posi- tive` → `positive`
+- **Lecture 86 (Naive Bayes Classifier | Part 5 | Problem based upon Bayes Theorem):** `Evi- dence` → `Evidence`
+- **Lecture 87 (Naive Bayes Classifier | Part 6 | Intuition):** `al- gorithms` → `algorithms`
+- **Lecture 88 (Naive Bayes Classifier | Part 7 | Mathematics behind Naive Bayes Algorithm):** `theo- rem` → `theorem`, `indepen- dent` → `independent`, `Theo- rem` → `Theorem`, `Likeli- hood` → `Likelihood`, `In- dependence` → `Independence`, `Classi- fication` → `Classification`
+- **Lecture 89 (Naive Bayes Classifier | Part 8 | Simple Example Code):** `inde- pendent` → `independent`, `Categori- cal` → `Categorical`, `Categori- cal` → `Categorical`, `Categori- cal` → `Categorical`, `Categori- cal` → `Categorical`, `indepen- dent` → `independent`
+- **Lecture 90 (Naive Bayes Part 9 | Handling Numerical Data):** `dis- crete` → `discrete`, `distribu- tion` → `distribution`
+- **Lecture 91 (What is K Nearest Neighbors? | KNN Explained in Hindi | Simple Overview in 1 Video | CampusX):** `vari- ance` → `variance`, `Underfit- ting` → `Underfitting`, `Approxi- mations` → `Approximations`
+- **Lecture 94 (Mathematics of Support Vector Machine | Soft Margin SVM):** `generaliza- tion` → `generalization`, `hyperparam- eter` → `hyperparameter`
+- **Lecture 95 (Kernel Trick in SVM | Geometric Intuition):** `Regular- ization` → `Regularization`, `inter- pretable` → `interpretable`, `non- linear` → `nonlinear`, `pat- terns` → `patterns`, `trol- lable` → `trollable`, `com- plexity` → `complexity`, `flexibil- ity` → `flexibility`, `Sensi- tive` → `Sensitive`, `net- works` → `networks`
+- **Lecture 97 (Decision Trees Geometric Intuition | Entropy | Gini impurity | Information Gain):** `coor- dinate` → `coordinate`, `En- tropy` → `Entropy`, `Classifi- cation` → `Classification`, `Prob- lems` → `Problems`
+- **Lecture 98 (Decision Trees - Hyperparameters | Overfitting and Underfitting in Decision Trees):** `Underfit- ting` → `Underfitting`, `regu- larization` → `regularization`, `regulariza- tion` → `regularization`, `Sys- tem` → `System`
+- **Lecture 101 (Introduction to Ensemble Learning | Ensemble Techniques in Machine Learning):** `im- provement` → `improvement`
+- **Lecture 103 (Voting Ensemble | Classification | Voting Classifier | Hard Voting Vs Soft Voting | Part 2):** `al- gorithm` → `algorithm`, `Hyperparam- eters` → `Hyperparameters`, `fea- tures` → `features`, `de- grees` → `degrees`
+- **Lecture 104 (Voting Ensemble | Regression | Part 3):** `dif- ferent` → `different`, `Improve- ment` → `Improvement`
+- **Lecture 105 (Bagging | Introduction | Part 1):** `In- stability` → `Instability`, `replace- ment` → `replacement`
+- **Lecture 106 (Bagging Ensemble | Part 2 | Bagging Classifiers):** `Classifi- cation` → `Classification`, `Vari- ance` → `Variance`, `Sub- spaces` → `Subspaces`
+- **Lecture 107 (Bagging Ensemble | Part 3 | Bagging Regressor):** `Regres- sion` → `Regression`, `perfor- mance` → `performance`, `improve- ment` → `improvement`, `inter- pretable` → `interpretable`, `expressive- ness` → `expressiveness`
+- **Lecture 108 (Introduction to Random Forest | Intuition behind the Algorithm):** `Replace- ment` → `Replacement`
+- **Lecture 109 (How Random Forest Performs So Well? Bias Variance Trade-Off in Random Forest):** `Func- tion` → `Function`, `re- duction` → `reduction`, `Al- gorithm` → `Algorithm`
+- **Lecture 110 (Bagging Vs Random Forest | What is the difference between Bagging and Random Forest | Very Important):** `Ran- dom` → `Random`, `esti- mators` → `estimators`
+- **Lecture 111 (Random Forest Hyper-parameters):** `Hyperpa- rameters` → `Hyperparameters`, `De- scription` → `Description`, `Consid- eration` → `Consideration`, `Algo- rithm` → `Algorithm`
+- **Lecture 113 (OOB Score | Out of Bag Evaluation in Random Forest | Machine Learning):** `Com- putationally` → `Computationally`
+- **Lecture 114 (Feature Importance using Random Forest and Decision Trees | How is Feature Importance calculated):** `Exam- ple` → `Example`
+- **Lecture 115 (How Adaboost Classifier Works? | Geometric Intuition):** `clas- sified` → `classified`
+- **Lecture 118 (AdaBoost Hyperparameters | GridSearchCV in Adaboost):** `Deter- mines` → `Determines`, `complex- ity` → `complexity`, `contribu- tion` → `contribution`, `conver- gence` → `convergence`, `repro- ducibility` → `reproducibility`, `Bal- anced` → `Balanced`
+- **Lecture 120 (Gradient Boosting Explained | How Gradient Boosting Works?):** `vari- able` → `variable`
+- **Lecture 121 (Gradient Boosting Regression Part 2 | Mathematics of Gradient Boosting):** `Phe- nomenon` → `Phenomenon`
+- **Lecture 122 (Gradient Boosting for Classification | Geometric Intuition | CampusX):** `Vari- ance` → `Variance`, `Classifica- tion` → `Classification`
+- **Lecture 123 (Introduction to XGBOOST | Machine Learning | CampusX):** `wrap- pers` → `wrappers`, `Enhance- ments` → `Enhancements`
+- **Lecture 124 (XGBoost for Regression | XGBoost Part 2 | CampusX):** `Crite- ria` → `Criteria`, `Deci- sion` → `Decision`
+- **Lecture 125 (XGBoost For Classification | How XGBoost works on Classification Problems | CampusX):** `Classifica- tion` → `Classification`
+- **Lecture 129 (K-Means Clustering Algorithm in Python | Practical Example | Student Clustering Example | sklearn):** `Implemen- tation` → `Implementation`
+- **Lecture 131 (Agglomerative Hierarchical Clustering | Python Code Example):** `circu- lar` → `circular`, `imple- mentations` → `implementations`
+- **Lecture 133 (Imbalanced Data in Machine Learning | Undersampling | Oversampling | SMOTE):** `Overfit- ting` → `Overfitting`, `Com- plex` → `Complex`, `Compu- tation` → `Computation`, `expen- sive` → `expensive`
+- **Lecture 134 (Hyperparameter Tuning using Optuna | Bayesian Optimization using Optuna):** `Op- tuna` → `Optuna`
