@@ -778,6 +778,8 @@ function isRenderable(el) {
   return el.getClientRects().length > 0;
 }
 
+let _mmdSeq = 0;
+
 function renderNotesDiagrams(root) {
   if (typeof mermaid === 'undefined') return;
   const scope = root || document;
@@ -792,9 +794,21 @@ function renderNotesDiagrams(root) {
   });
   try {
     const fresh = Array.from(scope.querySelectorAll('.mermaid:not([data-processed])')).filter(isRenderable);
-    fresh.forEach(node => {
-      Promise.resolve(mermaid.run({ nodes: [node] })).catch(() => { /* leave source visible on failure */ });
-    });
+    if (!fresh.length) return;
+    fresh.forEach(node => node.setAttribute('data-processed', 'true'));
+    (async () => {
+      for (const node of fresh) {
+        const src = node.dataset.mermaidSrc || node.textContent;
+        const uid = 'mmd-' + (++_mmdSeq);
+        try {
+          const { svg, bindFunctions } = await mermaid.render(uid, src);
+          node.innerHTML = svg;
+          if (bindFunctions) bindFunctions(node);
+        } catch (e) {
+          /* leave source visible on failure */
+        }
+      }
+    })();
   } catch (e) { /* leave source visible on failure */ }
 }
 
