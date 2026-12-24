@@ -3,9 +3,9 @@
 ## Coverage Summary
 
 - **Part A (Mechanical — diagrams, broken words, fences, KaTeX, figures):** 134/134 lectures
-- **Part B (Numbers verified against CampusX notebooks):** 12/134 lectures (Lectures 29–39 and 52 only)
-- **Part B (Outdated-API scan — `distplot`, `sparse=`, `.dt.week`, `fillna(inplace=True)`, `load_boston`):** 134/134 lectures
-- **Totals so far:** 131 diagrams fixed; 309 broken words rejoined; 46 Part B corrections/API updates
+- **Part B (Verified against CampusX code or direct calculation):** 40/134 lectures
+- **Part B (Outdated-API scan — `distplot`, `sparse=`, `.dt.week`, `fillna(inplace=True)`, `df.append`, `load_boston`):** 134/134 lectures
+- **Totals:** 131 diagrams fixed; 309 broken words rejoined; 30 corrections; 24 API updates
 
 ## Per-Lecture Log (Lectures 1–134)
 
@@ -19,24 +19,24 @@
 - **Lecture 8 (Application of Machine Learning | Real Life Machine Learning Applications):** Mechanical: 4 diagram(s) converted/validated | Part B (API scan only): none
 - **Lecture 9 (Machine Learning Development Life Cycle | MLDLC in Data Science):** Mechanical: 3 diagram(s) converted/validated, 3 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 10 (Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer | Data Science Job Roles):** Mechanical: 7 diagram(s) converted/validated, 6 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 11 (What are Tensors | Tensor In-depth Explanation | Tensor in Machine Learning):** Mechanical: 5 diagram(s) converted/validated, 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 11 (What are Tensors | Tensor In-depth Explanation | Tensor in Machine Learning):** Mechanical: 5 diagram(s) converted/validated, 1 broken word(s) rejoined | Part B (numbers & APIs verified): Replaced 4 'Expected Output' labels with 'Actual Output' (verified NumPy scalar/1D/2D/3D tensor shapes and dtypes)
 - **Lecture 12 (Installing Anaconda For Data Science | Jupyter Notebook for Machine Learning | Google Colab for ML):** Mechanical: 2 diagram(s) converted/validated, 2 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 13 (End to End Toy Project | Day 13 | 100 Days of Machine Learning):** Mechanical: 2 diagram(s) converted/validated, 3 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 14 (How to Frame a Machine Learning Problem | How to plan a Data Science Project Effectively):** Mechanical: 12 diagram(s) converted/validated, 4 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 15 (Working with CSV files | Day 15 | 100 Days of Machine Learning):** Mechanical: 2 diagram(s) converted/validated, 3 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 16 (Working with JSON/SQL | Day 16 | 100 Days of Machine Learning):** Mechanical: none | Part B (API scan only): none
-- **Lecture 17 (Fetching Data From an API | Day 17 | 100 Days of Machine Learning):** Mechanical: 2 diagram(s) converted/validated, 5 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 17 (Fetching Data From an API | Day 17 | 100 Days of Machine Learning):** Mechanical: 2 diagram(s) converted/validated, 5 broken word(s) rejoined | Part B (numbers & APIs verified): Replaced removed DataFrame.append() with pd.concat() (pandas >= 2.0)
 - **Lecture 18 (Fetching data using Web Scraping | Day 18 | 100 Days of Machine Learning):** Mechanical: 2 diagram(s) converted/validated, 6 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 19 (Understanding Your Data | Day 19 | 100 Days of Machine Learning):** Mechanical: 9 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 20 (EDA using Univariate Analysis | Day 20 | 100 Days of Machine Learning):** Mechanical: 1 diagram(s) converted/validated, 9 broken word(s) rejoined | Part B (API scan only): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
+- **Lecture 19 (Understanding Your Data | Day 19 | 100 Days of Machine Learning):** Mechanical: 9 broken word(s) rejoined | Part B (numbers & APIs verified): none
+- **Lecture 20 (EDA using Univariate Analysis | Day 20 | 100 Days of Machine Learning):** Mechanical: 1 diagram(s) converted/validated, 9 broken word(s) rejoined | Part B (numbers & APIs verified): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
 - **Lecture 21 (EDA using Bivariate and Multivariate Analysis | Day 21 | 100 Days of Machine Learning):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
-- **Lecture 22 (Pandas Profiling | Day 22 | 100 Days of Machine Learning):** Mechanical: 2 diagram(s) converted/validated, 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 22 (Pandas Profiling | Day 22 | 100 Days of Machine Learning):** Mechanical: 2 diagram(s) converted/validated, 1 broken word(s) rejoined | Part B (numbers & APIs verified): Fixed leftover __BAR__x placeholder -> $\bar{x}$ in Pearson correlation definition
 - **Lecture 23 (What is Feature Engineering | Day 23 | 100 Days of Machine Learning):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 24 (Feature Scaling - Standardization | Day 24 | 100 Days of Machine Learning):** Mechanical: 1 diagram(s) converted/validated | Part B (API scan only): none
-- **Lecture 25 (Feature Scaling - Normalization | MinMaxScaling | MaxAbsScaling | RobustScaling):** Mechanical: 18 diagram(s) converted/validated, 18 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 26 (Encoding Categorical Data | Ordinal Encoding | Label Encoding):** Mechanical: 2 diagram(s) converted/validated | Part B (API scan only): none
-- **Lecture 27 (One Hot Encoding | Handling Categorical Data | Day 27 | 100 Days of Machine Learning):** Mechanical: none | Part B (API scan only): Updated deprecated OneHotEncoder sparse= parameter to sparse_output= (scikit-learn >= 1.4); Updated deprecated OneHotEncoder sparse= parameter to sparse_output= (scikit-learn >= 1.4)
-- **Lecture 28 (Column Transformer in Machine Learning | How to use ColumnTransformer in Sklearn):** Mechanical: 1 diagram(s) converted/validated, 7 broken word(s) rejoined | Part B (API scan only): Updated deprecated OneHotEncoder sparse= parameter to sparse_output= (scikit-learn >= 1.4)
+- **Lecture 24 (Feature Scaling - Standardization | Day 24 | 100 Days of Machine Learning):** Mechanical: 1 diagram(s) converted/validated | Part B (numbers & APIs verified): Noted modern scikit-learn LogisticRegression convergence on unscaled Social_Network_Ads (87.50% vs older 65.83%)
+- **Lecture 25 (Feature Scaling - Normalization | MinMaxScaling | MaxAbsScaling | RobustScaling):** Mechanical: 18 diagram(s) converted/validated, 18 broken word(s) rejoined | Part B (numbers & APIs verified): none
+- **Lecture 26 (Encoding Categorical Data | Ordinal Encoding | Label Encoding):** Mechanical: 2 diagram(s) converted/validated | Part B (numbers & APIs verified): none
+- **Lecture 27 (One Hot Encoding | Handling Categorical Data | Day 27 | 100 Days of Machine Learning):** Mechanical: none | Part B (numbers & APIs verified): Updated deprecated OneHotEncoder sparse= parameter to sparse_output= (scikit-learn >= 1.4); Updated deprecated OneHotEncoder sparse= parameter to sparse_output= (scikit-learn >= 1.4)
+- **Lecture 28 (Column Transformer in Machine Learning | How to use ColumnTransformer in Sklearn):** Mechanical: 1 diagram(s) converted/validated, 7 broken word(s) rejoined | Part B (numbers & APIs verified): Updated deprecated OneHotEncoder sparse= parameter to sparse_output= (scikit-learn >= 1.4)
 - **Lecture 29 (Machine Learning Pipelines A-Z | Day 29 | 100 Days of Machine Learning):** Mechanical: 1 diagram(s) converted/validated, 1 broken word(s) rejoined | Part B (numbers & APIs verified): Updated deprecated OneHotEncoder(sparse=False) -> sparse_output=False; Fixed trf2 ColumnTransformer indices [1, 6] -> [1, 3] and sparse=False -> sparse_output=False; Added Corrected note explaining trf1 column reordering bug and sparse_output=False; Updated remaining sparse=False -> sparse_output=False in pipelines
 - **Lecture 30 (Function Transformer | Log Transform | Reciprocal Transform | Square Root Transform):** Mechanical: 1 diagram(s) converted/validated, 2 broken word(s) rejoined | Part B (numbers & APIs verified): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
 - **Lecture 31 (Power Transformer | Box - Cox Transform | Yeo - Johnson Transform):** Mechanical: 3 broken word(s) rejoined | Part B (numbers & APIs verified): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
@@ -50,34 +50,34 @@
 - **Lecture 39 (KNN Imputer | Multivariate Imputation | Handling Missing Data Part 5):** Mechanical: 1 broken word(s) rejoined | Part B (numbers & APIs verified): Corrected Median imputation accuracy (0.6816 -> 0.6927) from running Day 39 notebook
 - **Lecture 40 (Multivariate Imputation by Chained Equations for Missing Value | MICE Algorithm | Iterative Imputer):** Mechanical: 3 diagram(s) converted/validated, 4 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 41 (What are Outliers | Outliers in Machine Learning):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 42 (Outlier Detection and Removal using Z-score Method | Handling Outliers Part 2):** Mechanical: 3 broken word(s) rejoined | Part B (API scan only): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
-- **Lecture 43 (Outlier Detection and Removal using the IQR Method | Handing Outliers Part 3):** Mechanical: 1 diagram(s) converted/validated | Part B (API scan only): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
-- **Lecture 44 (Outlier Detection using the Percentile Method | Winsorization Technique):** Mechanical: none | Part B (API scan only): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
+- **Lecture 42 (Outlier Detection and Removal using Z-score Method | Handling Outliers Part 2):** Mechanical: 3 broken word(s) rejoined | Part B (numbers & APIs verified): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
+- **Lecture 43 (Outlier Detection and Removal using the IQR Method | Handing Outliers Part 3):** Mechanical: 1 diagram(s) converted/validated | Part B (numbers & APIs verified): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
+- **Lecture 44 (Outlier Detection using the Percentile Method | Winsorization Technique):** Mechanical: none | Part B (numbers & APIs verified): Updated deprecated sns.distplot() to sns.histplot(..., kde=True) / sns.kdeplot()
 - **Lecture 45 (Feature Construction | Feature Splitting):** Mechanical: 1 diagram(s) converted/validated | Part B (API scan only): none
 - **Lecture 46 (Curse of Dimensionality):** Mechanical: none | Part B (API scan only): none
 - **Lecture 47 (Principle Component Analysis  (PCA) | Part 1 | Geometric Intuition):** Mechanical: 1 diagram(s) converted/validated, 1 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 48 (Principle Component Analysis (PCA) | Part 2 | Problem Formulation and Step by Step Solution):** Mechanical: 1 diagram(s) converted/validated, 2 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 49 (Principle Component Analysis(PCA) | Part 3 | Code Example and Visualization):** Mechanical: 1 diagram(s) converted/validated, 2 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 50 (Simple Linear Regression | Code + Intuition | Simplest Explanation in Hindi):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 51 (Simple Linear Regression | Mathematical Formulation | Coding from Scratch):** Mechanical: 3 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 50 (Simple Linear Regression | Code + Intuition | Simplest Explanation in Hindi):** Mechanical: 1 broken word(s) rejoined | Part B (numbers & APIs verified): none
+- **Lecture 51 (Simple Linear Regression | Mathematical Formulation | Coding from Scratch):** Mechanical: 3 broken word(s) rejoined | Part B (numbers & APIs verified): Replaced 'Expected Output' with 'Actual Output' (verified m=0.5580, b=-0.8961)
 - **Lecture 52 (Regression Metrics | MSE, MAE & RMSE | R2 Score & Adjusted R2 Score):** Mechanical: 8 broken word(s) rejoined | Part B (numbers & APIs verified): none
-- **Lecture 53 (Multiple Linear Regression | Geometric Intuition & Code):** Mechanical: none | Part B (API scan only): none
+- **Lecture 53 (Multiple Linear Regression | Geometric Intuition & Code):** Mechanical: none | Part B (numbers & APIs verified): Fixed missing square-root symbol in RMSE = sqrt(MSE) = sqrt(1659.914) ~= 40.74
 - **Lecture 54 (Multiple Linear Regression | Part 2 | Mathematical Formulation From Scratch):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 55 (Multiple Linear Regression | Part 3 | Code From Scratch):** Mechanical: none | Part B (API scan only): none
+- **Lecture 55 (Multiple Linear Regression | Part 3 | Code From Scratch):** Mechanical: none | Part B (numbers & APIs verified): none
 - **Lecture 56 (What are the main Assumptions of Linear Regression? | Top 5 Assumptions of Linear Regression):** Mechanical: 5 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 57 (Gradient Descent From Scratch | End to End Gradient Descent | Gradient Descent Animation):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 58 (Batch Gradient Descent with Code Demo | Simple Explanation in Hindi):** Mechanical: none | Part B (API scan only): none
+- **Lecture 58 (Batch Gradient Descent with Code Demo | Simple Explanation in Hindi):** Mechanical: none | Part B (numbers & APIs verified): Replaced 'Expected Output' with 'Actual Output' (verified Sklearn R2=0.4399)
 - **Lecture 59 (Stochastic Gradient Descent):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 60 (Mini-Batch Gradient Descent):** Mechanical: 1 diagram(s) converted/validated | Part B (API scan only): none
 - **Lecture 61 (Polynomial Regression | Machine Learning):** Mechanical: none | Part B (API scan only): none
 - **Lecture 62 (Bias Variance Trade-off | Overfitting and Underfitting in Machine Learning):** Mechanical: 10 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 63 (Ridge Regression Part 1 | Geometric Intuition and Code | Regularized Linear Models):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 64 (Ridge Regression Part 2 | Mathematical Formulation & Code from scratch | Regularized Linear Models):** Mechanical: 5 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 65 (Ridge Regression Part 3 | Gradient Descent | Regularized Linear Models):** Mechanical: 1 diagram(s) converted/validated | Part B (API scan only): none
-- **Lecture 66 (5 Key Points - Ridge Regression | Part 4 | Regularized Linear Models):** Mechanical: 5 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 67 (Lasso Regression | Intuition and Code Sample | Regularized Linear Models):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 68 (Why Lasso Regression creates sparsity?):** Mechanical: 3 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 69 (ElasticNet Regression | Intuition and Code Example | Regularized Linear Models):** Mechanical: none | Part B (API scan only): none
+- **Lecture 63 (Ridge Regression Part 1 | Geometric Intuition and Code | Regularized Linear Models):** Mechanical: 2 broken word(s) rejoined | Part B (numbers & APIs verified): none
+- **Lecture 64 (Ridge Regression Part 2 | Mathematical Formulation & Code from scratch | Regularized Linear Models):** Mechanical: 5 broken word(s) rejoined | Part B (numbers & APIs verified): none
+- **Lecture 65 (Ridge Regression Part 3 | Gradient Descent | Regularized Linear Models):** Mechanical: 1 diagram(s) converted/validated | Part B (numbers & APIs verified): none
+- **Lecture 66 (5 Key Points - Ridge Regression | Part 4 | Regularized Linear Models):** Mechanical: 5 broken word(s) rejoined | Part B (numbers & APIs verified): none
+- **Lecture 67 (Lasso Regression | Intuition and Code Sample | Regularized Linear Models):** Mechanical: 2 broken word(s) rejoined | Part B (numbers & APIs verified): none
+- **Lecture 68 (Why Lasso Regression creates sparsity?):** Mechanical: 3 broken word(s) rejoined | Part B (numbers & APIs verified): none
+- **Lecture 69 (ElasticNet Regression | Intuition and Code Example | Regularized Linear Models):** Mechanical: none | Part B (numbers & APIs verified): none
 - **Lecture 70 (Logistic Regression Part 1 | Perceptron Trick):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 71 (Logistic Regression Part 2 | Perceptron Trick Code):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 72 (Logistic Regression Part 3 | Sigmoid Function | 100 Days of ML):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
@@ -87,7 +87,7 @@
 - **Lecture 76 (Accuracy and Confusion Matrix | Type 1 and Type 2 Errors | Classification Metrics Part 1):** Mechanical: 1 diagram(s) converted/validated, 4 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 77 (Precision, Recall and F1 Score | Classification Metrics Part 2):** Mechanical: none | Part B (API scan only): none
 - **Lecture 78 (ROC Curve in Machine Learning | ROC-AUC in Machine Learning Simplified | CampusX):** Mechanical: 1 diagram(s) converted/validated, 1 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 79 (Softmax Regression || Multinomial Logistic Regression || Logistic Regression Part 6):** Mechanical: 4 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 79 (Softmax Regression || Multinomial Logistic Regression || Logistic Regression Part 6):** Mechanical: 4 broken word(s) rejoined | Part B (numbers & APIs verified): none
 - **Lecture 80 (Polynomial Features in Logistic Regression | Non Linear Logistic Regression | Logistic Regression 7):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 81 (Logistic Regression Hyperparameters || Logistic Regression Part 8):** Mechanical: 3 diagram(s) converted/validated | Part B (API scan only): none
 - **Lecture 82 (Naive Bayes Classifier | Part 1 | Conditional Probability):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
@@ -97,7 +97,7 @@
 - **Lecture 86 (Naive Bayes Classifier | Part 5 | Problem based upon Bayes Theorem):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 87 (Naive Bayes Classifier | Part 6 | Intuition):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 88 (Naive Bayes Classifier | Part 7 | Mathematics behind Naive Bayes Algorithm):** Mechanical: 6 broken word(s) rejoined | Part B (API scan only): none
-- **Lecture 89 (Naive Bayes Classifier | Part 8 | Simple Example Code):** Mechanical: 6 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 89 (Naive Bayes Classifier | Part 8 | Simple Example Code):** Mechanical: 6 broken word(s) rejoined | Part B (numbers & APIs verified): none
 - **Lecture 90 (Naive Bayes Part 9 | Handling Numerical Data):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 91 (What is K Nearest Neighbors? | KNN Explained in Hindi | Simple Overview in 1 Video | CampusX):** Mechanical: 3 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 92 (Support Vector Machines | Geometric Intuition):** Mechanical: none | Part B (API scan only): none
@@ -121,7 +121,7 @@
 - **Lecture 110 (Bagging Vs Random Forest | What is the difference between Bagging and Random Forest | Very Important):** Mechanical: 2 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 111 (Random Forest Hyper-parameters):** Mechanical: 4 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 112 (Hyperparameter Tuning Random Forest using GridSearchCV and RandomizedSearchCV | Code Example):** Mechanical: none | Part B (API scan only): none
-- **Lecture 113 (OOB Score | Out of Bag Evaluation in Random Forest | Machine Learning):** Mechanical: 3 diagram(s) converted/validated, 1 broken word(s) rejoined | Part B (API scan only): none
+- **Lecture 113 (OOB Score | Out of Bag Evaluation in Random Forest | Machine Learning):** Mechanical: 3 diagram(s) converted/validated, 1 broken word(s) rejoined | Part B (numbers & APIs verified): Added random_state=42 for reproducibility; updated OOB Score (0.8058 -> 0.8223) and Test Accuracy (0.8689 -> 0.8361)
 - **Lecture 114 (Feature Importance using Random Forest and Decision Trees | How is Feature Importance calculated):** Mechanical: 1 broken word(s) rejoined, closed unclosed code fence / converted math block | Part B (API scan only): none
 - **Lecture 115 (How Adaboost Classifier Works? | Geometric Intuition):** Mechanical: 1 broken word(s) rejoined | Part B (API scan only): none
 - **Lecture 116 (AdaBoost - A Step by Step Explanation):** Mechanical: none | Part B (API scan only): none
